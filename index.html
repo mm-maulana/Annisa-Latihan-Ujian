@@ -3,17 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Latihan Soal MPLB Kelas XI - Kurikulum Merdeka</title>
+    <title>Latihan Soal XI MP1 - Kurikulum Merdeka</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #2563eb;
-            --primary-dark: #1d4ed8;
+            --primary: #1d4ed8;
+            --primary-dark: #1e40af;
             --primary-light: #eff6ff;
             --secondary: #0f172a;
-            --accent: #10b981;
-            --danger: #ef4444;
-            --warning: #f59e0b;
+            --accent: #059669;
+            --danger: #dc2626;
             --bg: #f8fafc;
             --card: #ffffff;
             --text: #1e293b;
@@ -34,39 +33,38 @@
             background-color: var(--bg);
             color: var(--text);
             line-height: 1.6;
-            padding-bottom: 40px;
+            padding-bottom: 44px;
         }
 
-        /* Header */
         header {
-            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
             color: white;
             padding: 28px 20px;
             text-align: center;
-            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+            box-shadow: 0 4px 14px rgba(29, 78, 216, 0.22);
         }
 
         .badge-top {
             display: inline-block;
-            background: rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.16);
             padding: 4px 14px;
             border-radius: 999px;
             font-size: 0.78rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
             margin-bottom: 10px;
         }
 
         header h1 {
-            font-size: 1.55rem;
+            font-size: 1.5rem;
             font-weight: 800;
             margin-bottom: 6px;
         }
 
         header p {
-            font-size: 0.92rem;
-            opacity: 0.9;
-            max-width: 650px;
+            font-size: 0.9rem;
+            opacity: 0.92;
+            max-width: 680px;
             margin: 0 auto;
         }
 
@@ -76,7 +74,6 @@
             padding: 0 16px;
         }
 
-        /* Card */
         .card {
             background: var(--card);
             border-radius: var(--radius);
@@ -86,7 +83,6 @@
             border: 1px solid var(--border);
         }
 
-        /* Tabs / Mode Switcher */
         .nav-tabs {
             display: flex;
             gap: 10px;
@@ -115,16 +111,17 @@
             box-shadow: 0 2px 6px rgba(0,0,0,0.08);
         }
 
-        /* Materi Accordion */
         .materi-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
             margin-bottom: 16px;
+            flex-wrap: wrap;
+            gap: 8px;
         }
 
         .materi-header h2 {
-            font-size: 1.25rem;
+            font-size: 1.2rem;
             color: var(--secondary);
         }
 
@@ -142,7 +139,7 @@
             border: none;
             text-align: left;
             font-weight: 700;
-            font-size: 0.98rem;
+            font-size: 0.96rem;
             color: var(--secondary);
             display: flex;
             justify-content: space-between;
@@ -170,7 +167,7 @@
 
         .accordion-content ul {
             padding-left: 20px;
-            margin-top: 6px;
+            margin-top: 8px;
         }
 
         .accordion-content li {
@@ -186,7 +183,6 @@
             font-size: 0.88rem;
         }
 
-        /* Session Selector */
         .session-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -207,11 +203,11 @@
         .session-card:hover {
             border-color: var(--primary);
             transform: translateY(-2px);
-            box-shadow: 0 8px 16px rgba(37, 99, 235, 0.1);
+            box-shadow: 0 8px 16px rgba(29, 78, 216, 0.1);
         }
 
         .session-num {
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             font-weight: 700;
             color: var(--primary);
             text-transform: uppercase;
@@ -219,7 +215,7 @@
         }
 
         .session-title {
-            font-size: 1.08rem;
+            font-size: 1.06rem;
             font-weight: 800;
             color: var(--secondary);
             margin-bottom: 4px;
@@ -254,7 +250,6 @@
             border-color: var(--primary);
         }
 
-        /* Quiz Interface */
         .quiz-top-bar {
             display: flex;
             justify-content: space-between;
@@ -296,11 +291,12 @@
         }
 
         .question-text {
-            font-size: 1.08rem;
+            font-size: 1.06rem;
             font-weight: 700;
             color: var(--secondary);
             margin-bottom: 18px;
             line-height: 1.55;
+            white-space: pre-line;
         }
 
         .options-list {
@@ -320,7 +316,7 @@
             border-radius: 12px;
             background: white;
             cursor: pointer;
-            font-size: 0.95rem;
+            font-size: 0.94rem;
             color: var(--text);
             transition: all 0.15s;
         }
@@ -369,7 +365,6 @@
             color: white;
         }
 
-        /* Instant Feedback Box */
         .feedback-box {
             margin-top: 18px;
             padding: 16px;
@@ -392,11 +387,8 @@
 
         .feedback-title {
             font-weight: 800;
-            font-size: 0.98rem;
+            font-size: 0.96rem;
             margin-bottom: 4px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
         }
 
         .feedback-exp {
@@ -404,7 +396,6 @@
             line-height: 1.5;
         }
 
-        /* Navigation Buttons */
         .quiz-controls {
             display: flex;
             justify-content: space-between;
@@ -416,10 +407,10 @@
         }
 
         .btn {
-            padding: 12px 20px;
+            padding: 12px 18px;
             border-radius: 10px;
             font-weight: 700;
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             cursor: pointer;
             border: none;
             transition: all 0.2s;
@@ -472,12 +463,11 @@
             margin-top: 10px;
         }
 
-        /* Question Palette */
         .palette-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
             gap: 6px;
-            margin-top: 16px;
+            margin-top: 14px;
         }
 
         .pal-btn {
@@ -506,7 +496,6 @@
             border-color: var(--danger);
         }
 
-        /* Result Screen */
         .result-box {
             text-align: center;
             padding: 10px 0;
@@ -544,6 +533,7 @@
             justify-content: center;
             gap: 20px;
             margin: 18px 0;
+            flex-wrap: wrap;
         }
 
         .stat-pill {
@@ -573,7 +563,7 @@
         }
 
         @media (max-width: 600px) {
-            header h1 { font-size: 1.3rem; }
+            header h1 { font-size: 1.25rem; }
             .card { padding: 18px; }
             .quiz-controls { flex-wrap: wrap; }
             .btn { flex: 1; }
@@ -583,40 +573,39 @@
 <body>
 
 <header>
-    <div class="badge-top">KURIKULUM MERDEKA • TA 2026/2027</div>
-    <h1>Latihan Soal Kelas XI MPLB (Adm. Perkantoran)</h1>
-    <p>Pengelolaan Administrasi Umum (Korespondensi & Tata Persuratan) serta Komunikasi di Tempat Kerja</p>
+    <div class="badge-top">KURIKULUM MERDEKA • TA 2026/2027 • KELAS XI (11 MP1)</div>
+    <h1>Latihan Soal Administrasi Perkantoran (MPLB)</h1>
+    <p>Pengelolaan Administrasi Umum (Korespondensi & Tata Persuratan) dan Komunikasi di Tempat Kerja</p>
 </header>
 
 <div class="container">
 
-    <!-- SCREEN 1: HOME (MATERI & PILIH SESI) -->
+    <!-- HALAMAN AWAL -->
     <div id="home-screen">
         <div class="nav-tabs">
-            <button class="tab-btn active" onclick="switchHomeTab('materi', this)">📖 Ringkasan Materi</button>
-            <button class="tab-btn" onclick="switchHomeTab('sesi', this)">📝 Mulai Latihan (100 Soal)</button>
+            <button class="tab-btn active" onclick="switchHomeTab('materi', this)">Ringkasan Materi</button>
+            <button class="tab-btn" onclick="switchHomeTab('sesi', this)">Mulai Latihan (100 Soal)</button>
         </div>
 
-        <!-- TAB MATERI -->
+        <!-- RINGKASAN MATERI -->
         <div id="tab-materi" class="card">
             <div class="materi-header">
                 <h2>Ringkasan Materi Sesuai Kisi-Kisi</h2>
-                <span style="font-size: 0.82rem; color: var(--text-muted);">Klik judul untuk membuka</span>
+                <span style="font-size: 0.82rem; color: var(--text-muted);">Klik judul topik untuk membuka</span>
             </div>
 
             <div class="accordion-item open">
                 <button class="accordion-title" onclick="toggleAccordion(this)">
-                    <span>1. Hakikat, Definisi, Istilah Lain & Fungsi Surat</span>
+                    <span>1. Hakikat, Definisi, Istilah Lain, Fungsi & Peran Surat</span>
                     <span>▼</span>
                 </button>
                 <div class="accordion-content">
-                    <p><strong>Definisi & Istilah Lain:</strong> Surat adalah sarana komunikasi tertulis untuk menyampaikan informasi dari satu pihak (pengirim) kepada pihak lain (penerima). Istilah lain surat dalam administrasi antara lain <em>warkat</em>, <em>korespondensi</em>, dan <em>tata persuratan</em>.</p>
+                    <p><strong>Definisi & Istilah Lain:</strong> Surat adalah sarana komunikasi tertulis untuk menyampaikan informasi dari satu pihak ke pihak lain. Istilah lain yang berkaitan dengan surat dalam administrasi antara lain <em>warkat</em>, <em>korespondensi</em> (kegiatan surat-menyurat), dan <em>tata persuratan</em>.</p>
                     <ul>
-                        <li><strong>Bukti Tertulis Autentik:</strong> Surat memiliki kekuatan hukum dan dapat dijadikan bukti sah (misalnya surat perjanjian, kwitansi, surat kuasa).</li>
-                        <li><strong>Bukti Historis:</strong> Surat menjadi catatan sejarah perkembangan suatu instansi/perusahaan dari masa ke masa.</li>
-                        <li><strong>Alat Pengingat:</strong> Arsip surat memudahkan pimpinan mengingat kembali kebijakan atau transaksi masa lalu.</li>
-                        <li><strong>Duta/Wakil Organisasi:</strong> Kerapian, bahasa, dan format surat mencerminkan citra dan profesionalisme instansi pengirim.</li>
-                        <li><strong>Pedoman Kerja:</strong> Surat keputusan, surat perintah, atau surat tugas menjadi dasar pelaksanaan pekerjaan.</li>
+                        <li><strong>Bukti Tertulis:</strong> Dokumen tertulis yang sah dan dapat dipertanggungjawabkan secara hukum atau administrasi (misalnya surat perjanjian, kwitansi, surat kuasa).</li>
+                        <li><strong>Bukti Historis:</strong> Catatan perkembangan dan perjalanan sejarah organisasi dari waktu ke waktu.</li>
+                        <li><strong>Alat Komunikasi & Duta Organisasi:</strong> Media penyampai pesan resmi sekaligus cerminan citra dan profesionalisme instansi.</li>
+                        <li><strong>Pedoman Kerja & Alat Pengingat:</strong> Dasar pelaksanaan tugas (seperti surat tugas/keputusan) serta rujukan arsip di masa mendatang.</li>
                     </ul>
                 </div>
             </div>
@@ -628,55 +617,51 @@
                 </button>
                 <div class="accordion-content">
                     <ul>
-                        <li><strong>Surat Sangat Rahasia (SR / RHS):</strong> Surat yang isinya sangat penting bagi keamanan negara/perusahaan. Menggunakan <strong>sampul rangkap tiga</strong>; sampul pertama dan kedua bertuliskan "Sangat Rahasia", sampul terluar polos.</li>
-                        <li><strong>Surat Rahasia (R):</strong> Surat yang isinya hanya boleh diketahui oleh pejabat yang berhak. Menggunakan <strong>sampul rangkap dua</strong>; sampul dalam bertuliskan "Rahasia".</li>
-                        <li><strong>Surat Konfidensial (Terbatas):</strong> Surat yang isinya hanya diketahui oleh kalangan pejabat tertentu dalam satu unit kerja.</li>
-                        <li><strong>Surat Biasa (B):</strong> Surat yang isinya tidak memerlukan pengamanan khusus dan jika diketahui orang lain tidak merugikan organisasi.</li>
+                        <li><strong>Surat Biasa:</strong> Isinya bersifat umum; jika diketahui pihak lain tidak merugikan atau mengganggu organisasi.</li>
+                        <li><strong>Surat Rahasia / Terbatas:</strong> Isinya hanya boleh diketahui oleh pejabat atau pihak tertentu yang berwenang.</li>
+                        <li><strong>Surat Sangat Rahasia:</strong> Isinya menyangkut keamanan/kepentingan vital organisasi atau negara; memerlukan pengamanan khusus dan sampul berlapis.</li>
                     </ul>
                 </div>
             </div>
 
             <div class="accordion-item">
                 <button class="accordion-title" onclick="toggleAccordion(this)">
-                    <span>3. Bagian-Bagian Surat & Kaidah Penulisan Efektif</span>
+                    <span>3. Bagian-Bagian Surat, Kaidah Penulisan & Bahasa Surat Bisnis</span>
                     <span>▼</span>
                 </button>
                 <div class="accordion-content">
-                    <p><strong>Urutan Bagian Surat Resmi (Dari Atas ke Bawah):</strong></p>
+                    <p><strong>Bagian & Letak Surat Resmi:</strong></p>
                     <ul>
-                        <li><strong>Kepala Surat (Kop Surat):</strong> Identitas instansi (logo, nama, alamat, kontak).</li>
-                        <li><strong>Tanggal Surat:</strong> Ditulis tanpa nama kota jika sudah tercantum di kop surat.</li>
-                        <li><strong>Nomor, Lampiran, dan Hal/Perihal:</strong> Memudahkan pengarsipan dan memberi gambaran singkat isi surat.</li>
-                        <li><strong>Alamat Tujuan (Alamat Dalam):</strong> Pihak yang dituju (menggunakan "Yth." tanpa "Kepada").</li>
-                        <li><strong>Salam Pembuka:</strong> Contoh: <em>Dengan hormat,</em></li>
-                        <li><strong>Isi Surat:</strong> Terdiri dari alinea pembuka, alinea isi (pokok masalah), dan alinea penutup.</li>
-                        <li><strong>Salam Penutup, Nama Jabatan, Tanda Tangan, Nama Terang & NIP/NIK.</strong></li>
-                        <li><strong>Tembusan (CC) & Inisial:</strong> Pihak lain yang perlu mengetahui isi surat serta kode pembuat/pengetik surat.</li>
+                        <li><strong>Kepala Surat (Kop):</strong> Di bagian paling atas, berisi identitas instansi (nama, alamat, kontak).</li>
+                        <li><strong>Tanggal Surat:</strong> Mencantumkan tanggal, bulan (ditulis lengkap), dan tahun. Jika nama kota sudah ada di kop surat, nama kota tidak perlu diulang.</li>
+                        <li><strong>Nomor, Lampiran, dan Hal/Perihal:</strong> Memudahkan pengarsipan serta menjelaskan jumlah lampiran dan inti isi surat.</li>
+                        <li><strong>Alamat Tujuan (Alamat Dalam):</strong> Ditulis menggunakan <em>Yth.</em> (tanpa <em>Kepada</em>), nama/jabatan penerima, dan alamat tujuan.</li>
+                        <li><strong>Salam Pembuka, Isi Surat (Pembuka, Isi, Penutup), Salam Penutup, Tanda Tangan, Nama/Jabatan, serta Tembusan.</strong></li>
                     </ul>
                     <div class="highlight-box">
-                        <strong>Ciri Bahasa & Prinsip Korespondensi Bisnis (5C):</strong> <em>Clear</em> (jelas), <em>Concise</em> (ringkas/padat), <em>Correct</em> (benar sesuai EYD/PUEBI), <em>Complete</em> (lengkap informasinya), dan <em>Courteous</em> (sopan & santun). Hindari kalimat bertele-tele atau bermakna ganda (ambigu).
+                        <strong>Kaidah & Bahasa Efektif:</strong> Gunakan bahasa Indonesia yang baku (sesuai EYD/PUEBI), jelas, ringkas, sopan, lengkap, tidak bertele-tele, dan tidak menimbulkan makna ganda.
                     </div>
                 </div>
             </div>
 
             <div class="accordion-item">
                 <button class="accordion-title" onclick="toggleAccordion(this)">
-                    <span>4. Prosedur Penanganan Surat Masuk & Surat Keluar</span>
+                    <span>4. Prosedur Penanganan Surat Masuk, Surat Keluar & Surat Rahasia</span>
                     <span>▼</span>
                 </button>
                 <div class="accordion-content">
-                    <p><strong>Urutan Penanganan Surat Masuk (Sistem Buku Agenda):</strong></p>
+                    <p><strong>Prosedur Penanganan Surat Masuk (Sistem Buku Agenda):</strong></p>
                     <ul>
-                        <li>1) <strong>Penerimaan:</strong> Menerima surat, mengecek kebenaran alamat, dan menandatangani bukti terima ekspedisi.</li>
-                        <li>2) <strong>Penyortiran:</strong> Memisahkan surat dinas (biasa, penting, rahasia) dan surat pribadi.</li>
-                        <li>3) <strong>Pembukaan Sampul:</strong> Membuka amplop (kecuali surat rahasia/pribadi yang langsung diteruskan dalam keadaan tertutup).</li>
-                        <li>4) <strong>Pencatatan:</strong> Mencatat ke dalam <strong>Buku Agenda Surat Masuk</strong> untuk kontrol dan pelacakan arsip.</li>
-                        <li>5) <strong>Pengarahan & Disposisi:</strong> Melampirkan <strong>Lembar Disposisi</strong> agar pimpinan dapat menuliskan instruksi tindak lanjut.</li>
-                        <li>6) <strong>Penyampaian & Penyimpanan:</strong> Mendistribusikan ke unit pengolah dengan Buku Ekspedisi Intern, lalu mengarsipkan.</li>
+                        <li>1) <strong>Penerimaan:</strong> Menerima surat, mengecek ketepatan alamat, dan menandatangani tanda terima.</li>
+                        <li>2) <strong>Penyortiran:</strong> Memisahkan surat berdasarkan sifat/kepentingannya (biasa, penting, rahasia, pribadi).</li>
+                        <li>3) <strong>Pembukaan Sampul:</strong> Membuka amplop surat dinas biasa/penting dan mengecek kelengkapan lampiran.</li>
+                        <li>4) <strong>Pencatatan:</strong> Mencatat surat masuk pada buku agenda/pencatatan agar terdata dan mudah dilacak.</li>
+                        <li>5) <strong>Pengarahan & Disposisi:</strong> Melampirkan lembar disposisi untuk arahan tindak lanjut pimpinan, lalu mendistribusikan dan mengarsipkan.</li>
                     </ul>
-                    <p style="margin-top: 10px;"><strong>Urutan Penanganan Surat Keluar:</strong></p>
+                    <p style="margin-top: 10px;"><strong>Prosedur Surat Keluar & Surat Rahasia:</strong></p>
                     <ul>
-                        <li>Pembuatan konsep (<em>draft</em>) → Persetujuan konsep oleh pimpinan (<em>acc</em>) → Pengetikan & pengecekan (<em>editing</em>) → Penandatanganan pimpinan → Pemberian nomor & cap/stempel dinas → Pencatatan di Buku Agenda Surat Keluar → Pelipatan & penyampulan → Pengiriman (dicatat di Buku Ekspedisi Ekstern) → Penyimpanan pertinggal (arsip).</li>
+                        <li><strong>Surat Keluar:</strong> Penyusunan konsep → persetujuan/pengetikan → penandatanganan & pemberian nomor/stempel → pencatatan & penyimpanan pertinggal → penyampulan & pengiriman.</li>
+                        <li><strong>Surat Rahasia:</strong> Tidak dibuka oleh petugas penerima umum; dicatat data luarnya lalu diteruskan dalam keadaan tertutup kepada pejabat yang berhak dengan pengamanan yang tepat.</li>
                     </ul>
                 </div>
             </div>
@@ -688,40 +673,33 @@
                 </button>
                 <div class="accordion-content">
                     <ul>
-                        <li><strong>Klasifikasi Komunikasi Administrasi:</strong>
-                            <br>• <em>Komunikasi Vertikal:</em> Atasan ke bawahan (<em>downward</em>, misal instruksi kerja) dan bawahan ke atasan (<em>upward</em>, misal laporan kerja).
-                            <br>• <em>Komunikasi Horizontal:</em> Antarpegawai/divisi yang setingkat (koordinasi tim).
-                            <br>• <em>Komunikasi Diagonal:</em> Antarpegawai berbeda tingkat dan berbeda divisi.
-                        </li>
-                        <li><strong>Komunikasi Nonverbal:</strong> Pesan melalui bahasa tubuh (<em>kinesik</em>), kontak mata, ekspresi wajah, postur tubuh, intonasi suara, dan jarak fisik (<em>proksemik</em>).</li>
-                        <li><strong>Etika Menangani Tamu & Situasi Konflik/Menantang:</strong>
-                            <br>• Terapkan <strong>5S</strong> (Senyum, Salam, Sapa, Sopan, Santun) dan berdiri saat menyambut tamu.
-                            <br>• Dalam situasi konflik/keluhan pelanggan: Dengarkan secara aktif (<em>active listening</em>) tanpa memotong pembicaraan, tetap tenang, berempati, hindari nada defensif/emosional, dan tawarkan solusi konkret.
-                        </li>
+                        <li><strong>Jenis Komunikasi Administrasi:</strong> Vertikal (atasan ke bawahan atau bawahan ke atasan), horizontal (antarrekan/unit sejajar), dan diagonal (lintas unit dan lintas tingkat jabatan).</li>
+                        <li><strong>Komunikasi Nonverbal:</strong> Penyampaian pesan tanpa kata melalui kontak mata, ekspresi wajah, postur/gerak tubuh, intonasi suara, dan penampilan.</li>
+                        <li><strong>Etika & Teknik Komunikasi Langsung:</strong> Bersikap ramah dan sopan saat melayani tamu, mendengarkan aktif, tetap tenang dan objektif dalam situasi konflik atau tantangan kerja, serta menyampaikan pesan secara jelas.</li>
                     </ul>
                 </div>
             </div>
 
             <button class="btn btn-next" style="width: 100%; margin-top: 10px;" onclick="switchHomeTab('sesi', document.querySelectorAll('.tab-btn')[1])">
-                Siap Mengerjakan Latihan Soal →
+                Lanjut ke Pilihan Sesi Soal →
             </button>
         </div>
 
-        <!-- TAB PILIH SESI -->
+        <!-- PILIH SESI -->
         <div id="tab-sesi" class="card hidden">
-            <h2 style="font-size: 1.25rem; color: var(--secondary); margin-bottom: 6px;">Pilih Sesi Latihan Soal</h2>
-            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 18px;">Total tersedia <strong>100 soal</strong> yang dibagi menjadi 4 sesi (25 soal per sesi). Setiap sesi dilengkapi <em>Instant Feedback</em>, tombol <em>Back</em>, dan fitur kirim skor ke WhatsApp.</p>
+            <h2 style="font-size: 1.2rem; color: var(--secondary); margin-bottom: 6px;">Pilih Sesi Latihan (25 Soal per Sesi)</h2>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 18px;">Total <strong>100 soal</strong> terbagi ke dalam 4 sesi. Setiap jawaban memberikan <em>instant feedback</em> dan dapat dibagikan hasilnya ke WhatsApp.</p>
 
             <div class="student-input-group">
-                <label for="student-name">Nama Lengkap & Kelas (Untuk Laporan WA):</label>
-                <input type="text" id="student-name" placeholder="Contoh: Rina Amelia - XI MP 1">
+                <label for="student-name">Nama & Kelas (Opsional, untuk rekap hasil WA):</label>
+                <input type="text" id="student-name" placeholder="Contoh: Budi Santoso - XI MP 1">
             </div>
 
             <div class="session-grid">
                 <div class="session-card" onclick="startSession(0)">
                     <div class="session-num">Sesi 1</div>
                     <div class="session-title">Soal 1 – 25</div>
-                    <div class="session-desc">Hakikat, Fungsi & Klasifikasi Surat</div>
+                    <div class="session-desc">Hakikat, Fungsi, Peran & Sifat Surat</div>
                 </div>
                 <div class="session-card" onclick="startSession(1)">
                     <div class="session-num">Sesi 2</div>
@@ -736,16 +714,16 @@
                 <div class="session-card" onclick="startSession(3)">
                     <div class="session-num">Sesi 4</div>
                     <div class="session-title">Soal 76 – 100</div>
-                    <div class="session-desc">Komunikasi Tempat Kerja & Evaluasi Campuran</div>
+                    <div class="session-desc">Komunikasi Tempat Kerja & Evaluasi</div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- SCREEN 2: QUIZ -->
+    <!-- HALAMAN KUIS -->
     <div id="quiz-screen" class="card hidden">
         <div class="quiz-top-bar">
-            <span class="topic-tag" id="q-topic">Topik Materi</span>
+            <span class="topic-tag" id="q-topic">Topik</span>
             <span class="progress-text" id="q-counter">Soal 1 / 25</span>
         </div>
 
@@ -753,11 +731,10 @@
             <div class="progress-bar-fill" id="progress-fill"></div>
         </div>
 
-        <div class="question-text" id="q-text">Memuat pertanyaan...</div>
+        <div class="question-text" id="q-text">Memuat soal...</div>
 
         <div class="options-list" id="options-container"></div>
 
-        <!-- Instant Feedback -->
         <div class="feedback-box" id="feedback-box">
             <div class="feedback-title" id="feedback-title"></div>
             <div class="feedback-exp" id="feedback-exp"></div>
@@ -765,40 +742,40 @@
 
         <div class="quiz-controls">
             <button class="btn btn-back" id="btn-prev" onclick="prevQuestion()">← Back</button>
-            <button class="btn btn-back" onclick="quitToHome()" style="font-size: 0.82rem;">Keluar Sesi</button>
+            <button class="btn btn-back" onclick="quitToHome()" style="font-size: 0.82rem;">Menu Sesi</button>
             <button class="btn btn-next" id="btn-next" onclick="nextQuestion()">Selanjutnya →</button>
         </div>
 
         <div style="margin-top: 22px; border-top: 1px dashed var(--border); padding-top: 14px;">
-            <div style="font-size: 0.82rem; font-weight: 700; color: var(--text-muted); margin-bottom: 8px;">Navigasi Nomor Soal:</div>
+            <div style="font-size: 0.82rem; font-weight: 700; color: var(--text-muted);">Nomor Soal Sesi Ini:</div>
             <div class="palette-grid" id="palette-grid"></div>
         </div>
     </div>
 
-    <!-- SCREEN 3: RESULT -->
+    <!-- HALAMAN HASIL -->
     <div id="result-screen" class="card hidden">
         <div class="result-box">
-            <span class="topic-tag" id="res-session-label">Sesi 1 Selesai</span>
+            <span class="topic-tag" id="res-session-label">Sesi Selesai</span>
             <h2 style="margin-top: 10px; font-size: 1.4rem;">Hasil Latihan Soal</h2>
             <p id="res-student-name" style="color: var(--text-muted); font-weight: 600;"></p>
 
             <div class="score-circle">
                 <div class="score-val" id="res-score">0</div>
-                <div class="score-label">NILAI AKHIR</div>
+                <div class="score-label">NILAI</div>
             </div>
 
             <div class="stats-row">
-                <div class="stat-pill stat-benar">✔ Benar: <span id="res-correct">0</span></div>
-                <div class="stat-pill stat-salah">✖ Salah: <span id="res-wrong">0</span></div>
+                <div class="stat-pill stat-benar">Benar: <span id="res-correct">0</span></div>
+                <div class="stat-pill stat-salah">Salah: <span id="res-wrong">0</span></div>
             </div>
 
             <p id="res-message" style="font-size: 0.95rem; max-width: 500px; margin: 0 auto 16px;"></p>
 
             <button class="btn btn-wa" onclick="shareToWhatsApp()">
-                📲 Bagikan Hasil ke WhatsApp
+                Kirim Hasil ke WhatsApp
             </button>
             <button class="btn btn-home" onclick="quitToHome()">
-                ← Kembali ke Menu Utama / Pilih Sesi Lain
+                Kembali ke Halaman Awal
             </button>
         </div>
     </div>
@@ -806,724 +783,722 @@
 </div>
 
 <script>
-// BANK 100 SOAL SESUAI KISI-KISI KELAS XI MPLB (11 MP1) KURIKULUM MERDEKA
+// 100 SOAL TERVERIFIKASI SESUAI KISI-KISI KELAS XI MP1 (SEMESTER GANJIL)
 const questionBank = [
-    // === SESI 1: HAKIKAT, DEFINISI, FUNGSI, PERAN & KLASIFIKASI SURAT (1 - 25) ===
+    // ================= SESI 1 (SOAL 1 - 25): HAKIKAT, DEFINISI, FUNGSI, PERAN & SIFAT SURAT =================
     {
         topic: "Definisi & Hakikat Surat",
-        q: "Dalam administrasi perkantoran, sarana komunikasi tertulis yang digunakan untuk menyampaikan informasi dari satu pihak kepada pihak lain disebut ....",
-        opts: ["Surat", "Notula", "Agenda", "Ekspedisi"],
+        q: "Alat komunikasi tertulis yang digunakan untuk menyampaikan informasi atau pernyataan dari satu pihak kepada pihak lain dalam kegiatan perkantoran disebut ....",
+        opts: ["Surat", "Agenda", "Ekspedisi", "Notula"],
         ans: 0,
-        exp: "Surat merupakan sarana komunikasi tertulis untuk menyampaikan informasi, pernyataan, atau pesan dari pengirim kepada penerima."
+        exp: "Surat adalah sarana komunikasi tertulis untuk menyampaikan pesan/informasi resmi maupun tidak resmi dari pengirim ke penerima."
     },
     {
         topic: "Definisi & Istilah Lain Surat",
-        q: "Istilah lain yang sering digunakan untuk menyebut surat atau naskah dinas dalam kegiatan administrasi perkantoran adalah ....",
-        opts: ["Warkat", "Kliping", "Brochure", "Katalog"],
+        q: "Dalam ilmu administrasi perkantoran, istilah lain yang sering digunakan untuk menyebut surat atau dokumen tertulis yang bernilai guna disebut ....",
+        opts: ["Warkat", "Brosur", "Katalog", "Spanduk"],
         ans: 0,
-        exp: "Warkat adalah istilah lain dari surat atau dokumen tertulis yang berisi informasi/data administrasi."
+        exp: "Warkat adalah istilah lain dari surat atau naskah tertulis yang mengandung informasi dan dicatat/diarsipkan dalam administrasi."
     },
     {
         topic: "Fungsi dan Hakikat Surat",
-        q: "Perusahaan menyimpan surat perjanjian kerja sama dengan vendor selama bertahun-tahun agar apabila terjadi perselisihan di pengadilan dapat dipertanggungjawabkan secara hukum. Hal ini menunjukkan fungsi surat sebagai ....",
-        opts: ["Bukti tertulis yang autentik", "Alat pengingat kegiatan", "Duta atau wakil organisasi", "Bukti historis perusahaan"],
+        q: "Dokumen kontrak kerja sama atau surat kuasa yang ditandatangani kedua belah pihak dapat dijadikan dasar sah apabila terjadi perselisihan. Fungsi surat tersebut adalah sebagai ....",
+        opts: ["Bukti tertulis", "Alat hiburan", "Media iklan", "Catatan harian"],
         ans: 0,
-        exp: "Surat perjanjian atau kontrak memiliki kekuatan hukum sehingga berfungsi sebagai bukti tertulis yang autentik."
+        exp: "Surat yang sah dan bertanda tangan berfungsi sebagai bukti tertulis yang dapat dipertanggungjawabkan."
     },
     {
         topic: "Fungsi dan Hakikat Surat",
-        q: "Arsip surat-surat lama milik sebuah instansi pemerintah dijadikan bahan penelitian untuk mengetahui perubahan struktur organisasi sejak tahun 1980. Fungsi surat pada ilustrasi tersebut adalah sebagai ....",
-        opts: ["Bukti historis", "Pedoman kerja", "Alat promosi", "Alat pengingat"],
+        q: "Arsip surat-surat lama suatu instansi digunakan untuk menelusuri perkembangan kebijakan dan peristiwa organisasi sejak puluhan tahun lalu. Hal ini menunjukkan fungsi surat sebagai ....",
+        opts: ["Bukti historis", "Pedoman teknis", "Alat promosi", "Surat undangan"],
         ans: 0,
-        exp: "Surat berfungsi sebagai bukti historis karena dapat melacak perkembangan dan sejarah suatu organisasi dari masa ke masa."
+        exp: "Surat merekam peristiwa dan kebijakan masa lalu sehingga menjadi bukti historis bagi organisasi."
     },
     {
         topic: "Peranan Surat dalam Organisasi",
-        q: "Sebuah surat penawaran barang dicetak menggunakan kertas berkualitas baik, kop surat yang elegan, serta bahasa yang santun sehingga penerima terkesan dengan profesionalisme perusahaan. Dalam situasi ini surat berperan sebagai ....",
-        opts: ["Duta atau wakil organisasi", "Bukti historis", "Pedoman pelaksanaan tugas", "Alat kontrol keuangan"],
+        q: "Susunan bahasa yang santun, tata letak yang rapi, serta kertas dan kop surat yang baik pada surat penawaran membuat mitra menilai perusahaan secara positif. Peran surat dalam kondisi ini adalah sebagai ....",
+        opts: ["Duta atau wakil organisasi", "Bukti historis", "Buku agenda", "Lembar disposisi"],
         ans: 0,
-        exp: "Surat mencerminkan citra dan wibawa pengirimnya, sehingga berperan sebagai duta atau wakil organisasi di hadapan pihak luar."
+        exp: "Surat mewakili citra, ketertiban, dan profesionalisme organisasi di hadapan pihak luar."
     },
     {
         topic: "Fungsi Surat dalam Organisasi",
-        q: "Manajer HRD menerbitkan Surat Tugas kepada staf administrasi untuk melakukan perjalanan dinas ke cabang Surabaya. Bagi staf tersebut, surat tugas berfungsi sebagai ....",
-        opts: ["Pedoman kerja", "Bukti historis", "Media iklan", "Alat pengingat arsip"],
+        q: "Pimpinan menerbitkan surat tugas kepada staf administrasi untuk mengikuti pelatihan di luar kota. Bagi staf tersebut, surat itu berfungsi sebagai ....",
+        opts: ["Pedoman atau dasar pelaksanaan tugas", "Bukti historis", "Surat tagihan", "Kartu kendali"],
         ans: 0,
-        exp: "Surat perintah atau surat tugas memberikan dasar hukum dan arahan resmi dalam melaksanakan suatu pekerjaan (pedoman kerja)."
+        exp: "Surat tugas menjadi dasar resmi dan pedoman kerja bagi pegawai yang ditugaskan."
     },
     {
         topic: "Hakikat Surat sebagai Alat Komunikasi",
-        q: "Dibandingkan komunikasi lisan melalui telepon, keunggulan utama hakikat surat sebagai alat komunikasi tertulis dalam bisnis adalah ....",
-        opts: ["Isi pesan terdokumentasi secara tetap dan dapat dibaca ulang", "Tidak memerlukan biaya sama sekali dalam pembuatannya", "Dapat langsung mendapat reaksi emosional penerima", "Tidak terikat oleh aturan tata bahasa resmi"],
+        q: "Keunggulan hakikat surat sebagai alat komunikasi tertulis dibandingkan penyampaian pesan lisan secara sepintas adalah ....",
+        opts: ["Pesan terdokumentasi secara tertulis sehingga dapat dibaca ulang dan ditelusuri", "Tidak memerlukan ketelitian dalam penulisan", "Selalu mendapat jawaban dalam hitungan detik", "Tidak perlu disimpan sebagai arsip"],
         ans: 0,
-        exp: "Sebagai alat komunikasi tertulis, surat merekam informasi secara permanen sehingga mengurangi risiko salah tafsir dan bisa dicek kembali."
+        exp: "Komunikasi tertulis melalui surat terekam secara jelas sehingga bisa dibaca kembali dan dijadikan rujukan."
     },
     {
         topic: "Fungsi Surat dalam Administrasi",
-        q: "Ketika pimpinan lupa mengenai rincian kesepakatan harga tahun lalu dengan klien, sekretaris membuka kembali arsip surat penawaran terdahulu. Hal ini membuktikan fungsi surat sebagai ....",
-        opts: ["Alat pengingat", "Duta organisasi", "Bukti historis", "Alat pengawasan"],
+        q: "Ketika pegawai perlu mengingat kembali isi kesepakatan pengiriman barang bulan lalu, arsip surat pesanan tersebut dibuka kembali. Fungsi surat yang tampak adalah sebagai ....",
+        opts: ["Alat pengingat", "Media promosi", "Alat peraga", "Surat pengantar"],
         ans: 0,
-        exp: "Arsip surat membantu pimpinan dan pegawai mengingat kembali hal-hal atau kesepakatan yang pernah terjadi sebelumnya."
+        exp: "Arsip surat membantu pihak organisasi mengingat kembali informasi atau kesepakatan yang pernah terjadi."
     },
     {
-        topic: "Klasifikasi Surat",
-        q: "Surat yang isinya tidak memerlukan pengamanan khusus karena apabila diketahui oleh orang lain tidak akan membahayakan maupun merugikan instansi termasuk klasifikasi surat ....",
-        opts: ["Biasa", "Konfidensial", "Rahasia", "Sangat Rahasia"],
+        topic: "Jenis-Jenis Surat Berdasarkan Sifatnya",
+        q: "Surat yang isinya bersifat umum dan apabila diketahui oleh pihak lain tidak merugikan instansi disebut surat bersifat ....",
+        opts: ["Biasa", "Sangat rahasia", "Rahasia", "Sangat penting"],
         ans: 0,
-        exp: "Surat biasa memiliki isi informasi umum yang tidak berdampak negatif jika diketahui pihak lain."
+        exp: "Surat biasa berisi informasi umum yang tidak memerlukan pengamanan kerahasiaan khusus."
     },
     {
-        topic: "Klasifikasi Surat",
-        q: "Dokumen hasil seleksi penerimaan pegawai baru yang hanya boleh diketahui oleh panitia rekrutmen dan kepala bagian SDM diklasifikasikan sebagai surat ....",
-        opts: ["Konfidensial (Terbatas)", "Biasa", "Niaga terbuka", "Edaran umum"],
+        topic: "Jenis-Jenis Surat Berdasarkan Sifatnya",
+        q: "Surat yang isinya hanya boleh diketahui oleh pejabat atau pihak tertentu yang berhak menanganinya tergolong surat bersifat ....",
+        opts: ["Rahasia", "Biasa", "Umum", "Terbuka"],
         ans: 0,
-        exp: "Surat konfidensial bersifat terbatas, hanya boleh diketahui oleh kalangan pejabat tertentu yang berkepentingan."
+        exp: "Surat rahasia hanya boleh dibaca dan ditindaklanjuti oleh orang yang memiliki kewenangan."
     },
     {
-        topic: "Klasifikasi Surat",
-        q: "Surat yang memuat strategi akuisisi perusahaan atau dokumen keamanan negara yang hanya boleh dibuka oleh pimpinan tertinggi diklasifikasikan sebagai surat ....",
-        opts: ["Sangat Rahasia", "Biasa", "Penting", "Konfidensial"],
+        topic: "Jenis-Jenis Surat Berdasarkan Sifatnya",
+        q: "Surat yang memuat informasi sangat vital bagi keamanan atau kelangsungan organisasi sehingga kebocorannya dapat menimbulkan kerugian besar tergolong surat ....",
+        opts: ["Sangat rahasia", "Biasa", "Pemberitahuan", "Undangan"],
         ans: 0,
-        exp: "Surat Sangat Rahasia memiliki tingkat keamanan tertinggi karena kebocorannya dapat membahayakan organisasi atau negara."
-    },
-    {
-        topic: "Klasifikasi Surat",
-        q: "Berdasarkan tujuannya dalam dunia usaha, surat yang dikirim oleh penjual kepada calon pembeli untuk memperkenalkan produk beserta daftar harganya disebut surat ....",
-        opts: ["Penawaran", "Pesanan", "Pengaduan", "Tagihan"],
-        ans: 0,
-        exp: "Surat penawaran (offer) dibuat penjual untuk menawarkan barang/jasa kepada calon pembeli."
-    },
-    {
-        topic: "Klasifikasi Surat",
-        q: "Surat yang dibuat oleh instansi pemerintah untuk kepentingan penyelenggaraan pemerintahan dan ditandatangani oleh pejabat berwenang disebut surat ....",
-        opts: ["Dinas", "Niaga", "Pribadi", "Sosial"],
-        ans: 0,
-        exp: "Surat dinas adalah surat resmi yang berkaitan dengan kegiatan kedinasan/pemerintahan."
-    },
-    {
-        topic: "Etika dan Prinsip Korespondensi",
-        q: "Dalam prinsip korespondensi bisnis dikenal istilah 5C. Prinsip yang menekankan bahwa surat harus disusun secara ringkas, langsung pada pokok persoalan, dan tidak bertele-tele disebut ....",
-        opts: ["Concise (Ringkas)", "Courteous (Sopan)", "Complete (Lengkap)", "Correct (Benar)"],
-        ans: 0,
-        exp: "Concise berarti ringkas dan padat, menyampaikan inti pesan tanpa kata-kata mubazir."
-    },
-    {
-        topic: "Etika dan Prinsip Korespondensi",
-        q: "Saat menyusun surat penolakan lamaran kerja atau penolakan pengajuan kredit, penulis surat wajib menjaga perasaan penerima dengan memilih kata yang halus dan menghargai. Prinsip korespondensi yang diterapkan adalah ....",
-        opts: ["Courteous (Sopan santun)", "Concise (Singkat)", "Chronological (Urut waktu)", "Commercial (Komersial)"],
-        ans: 0,
-        exp: "Courteous adalah kesopanan dan rasa hormat dalam korespondensi agar hubungan baik tetap terjaga meski berisi penolakan."
-    },
-    {
-        topic: "Etika dan Prinsip Korespondensi",
-        q: "Sebelum mengirimkan surat pesanan barang, staf administrasi memastikan jumlah unit, tipe barang, harga satuan, dan alamat pengiriman sudah tercantum seluruhnya. Hal ini sesuai dengan prinsip ....",
-        opts: ["Complete (Lengkap)", "Courteous (Sopan)", "Clear (Jelas)", "Creative (Kreatif)"],
-        ans: 0,
-        exp: "Complete berarti informasi dalam surat lengkap sehingga penerima tidak perlu bertanya ulang."
-    },
-    {
-        topic: "Etika dan Prinsip Korespondensi",
-        q: "Etika korespondensi yang tepat ketika membalas surat masuk dari mitra bisnis yang meminta informasi produk adalah ....",
-        opts: ["Segera membalas secara akurat, ramah, dan mencantumkan nomor surat rujukan", "Menunda balasan hingga berminggu-minggu agar terlihat sibuk", "Membalas dengan singkatan bahasa gaul agar terasa akrab", "Mengabaikan bagian salam pembuka dan langsung menulis harga"],
-        ans: 0,
-        exp: "Etika korespondensi bisnis menuntut respons cepat, sopan, informatif, serta merujuk pada surat yang dibalas."
+        exp: "Surat sangat rahasia memiliki tingkat kerahasiaan tertinggi dan menuntut pengamanan ekstra."
     },
     {
         topic: "Peranan Surat dalam Organisasi",
-        q: "Surat Edaran yang ditempel di papan pengumuman dan dikirim ke seluruh divisi mengenai perubahan jam kerja selama bulan Ramadan berperan sebagai ....",
-        opts: ["Sarana penyampaian informasi serentak dalam organisasi", "Bukti transaksi keuangan perusahaan", "Dokumen rahasia negara", "Surat perjanjian bilateral"],
+        q: "Mengapa surat berperan penting dalam menghubungkan organisasi dengan pihak eksternal seperti pelanggan, pemasok, dan instansi mitra?",
+        opts: ["Menjadi saluran komunikasi resmi yang terstruktur dan terdokumentasi", "Menggantikan seluruh pertemuan tatap muka pimpinan", "Menghapus kebutuhan pencatatan administrasi", "Digunakan hanya untuk mengirim barang fisik"],
         ans: 0,
-        exp: "Surat edaran berfungsi menyebarkan informasi atau kebijakan yang berlaku untuk banyak pihak di dalam organisasi."
+        exp: "Surat menjadi media komunikasi resmi antarorganisasi yang jelas dan terdokumentasi."
+    },
+    {
+        topic: "Fungsi dan Hakikat Surat",
+        q: "Sebuah kuitansi pembayaran resmi yang dibubuhi tanda tangan penerima uang berfungsi dalam administrasi sebagai ....",
+        opts: ["Bukti transaksi tertulis yang sah", "Surat edaran", "Duta organisasi", "Alat pengingat jadwal"],
+        ans: 0,
+        exp: "Kuitansi merupakan bukti tertulis bahwa pembayaran telah diterima sesuai nominal yang tertera."
     },
     {
         topic: "Hakikat Surat",
-        q: "Manakah pernyataan berikut yang paling tepat menggambarkan hakikat surat sebagai media komunikasi?",
-        opts: ["Komunikasi satu arah secara tertulis yang tertunda (delayed feedback)", "Komunikasi tatap muka secara langsung dengan umpan balik seketika", "Komunikasi massa melalui gelombang radio dan televisi", "Komunikasi nonverbal melalui gerakan tubuh pengirim"],
+        q: "Kegiatan saling berkirim surat antara dua pihak atau lebih secara berkesinambungan disebut ....",
+        opts: ["Korespondensi", "Kearsipan", "Disposisi", "Inventarisasi"],
         ans: 0,
-        exp: "Surat merupakan komunikasi tertulis tidak langsung sehingga umpan baliknya bersifat tertunda (delayed)."
+        exp: "Korespondensi adalah kegiatan surat-menyurat antara pihak-pihak yang saling berhubungan."
     },
     {
-        topic: "Klasifikasi Surat",
-        q: "Berdasarkan wujud fisiknya, lembaran kertas tebal berukuran kecil yang dikirim tanpa amplop dan biasa digunakan untuk ucapan selamat atau berita singkat disebut ....",
-        opts: ["Kartu pos", "Warkat pos", "Memo", "Telegram"],
+        topic: "Jenis-Jenis Surat Berdasarkan Sifatnya",
+        q: "Pengumuman jadwal libur kantor yang ditempel di papan informasi dan dikirim ke seluruh unit kerja termasuk jenis surat bersifat ....",
+        opts: ["Biasa", "Rahasia", "Sangat rahasia", "Terbatas pimpinan"],
         ans: 0,
-        exp: "Kartu pos terbuat dari karton tipis berbentuk persegi panjang yang dikirim terbuka tanpa amplop."
+        exp: "Informasi jadwal libur umum tidak bersifat rahasia sehingga termasuk surat biasa."
     },
     {
-        topic: "Klasifikasi Surat",
-        q: "Komunikasi tertulis intern yang dibuat oleh atasan kepada bawahan atau antarpejabat setingkat di dalam satu kantor untuk meminta atau memberi informasi singkat disebut ....",
-        opts: ["Memo / Nota Dinas", "Surat Kuasa", "Surat Pengantar", "Surat Keputusan"],
+        topic: "Fungsi Surat dalam Organisasi",
+        q: "Surat keputusan atau instruksi kerja tertulis dari pimpinan membantu pegawai memahami tugasnya karena surat berfungsi sebagai ....",
+        opts: ["Pedoman kerja", "Bukti historis", "Alat tukar", "Laporan keuangan"],
         ans: 0,
-        exp: "Memo atau nota dinas adalah surat intern yang ringkas untuk keperluan komunikasi di dalam lingkungan organisasi sendiri."
+        exp: "Instruksi atau keputusan tertulis menjadi acuan/pedoman dalam menjalankan pekerjaan."
+    },
+    {
+        topic: "Hakikat Surat",
+        q: "Unsur utama yang selalu ada dalam hakikat sebuah surat adalah ....",
+        opts: ["Adanya pengirim, penerima, pesan/informasi, dan media tertulis", "Adanya perangko dan amplop berwarna", "Panjangnya harus lebih dari dua halaman", "Selalu dikirim melalui jasa kurir"],
+        ans: 0,
+        exp: "Secara hakiki, surat memuat pengirim, penerima, isi pesan, dan media tertulis."
+    },
+    {
+        topic: "Jenis-Jenis Surat Berdasarkan Sifatnya",
+        q: "Dokumen evaluasi kinerja atau rencana strategi rahasia perusahaan sebaiknya diperlakukan sebagai surat ....",
+        opts: ["Rahasia / Sangat rahasia", "Biasa", "Edaran umum", "Ucapan selamat"],
+        ans: 0,
+        exp: "Informasi internal sensitif seperti evaluasi/strategi harus dijaga kerahasiaannya."
     },
     {
         topic: "Fungsi Surat dalam Administrasi",
-        q: "Jika suatu perusahaan ingin membuktikan bahwa barang pesanan telah diserahkan dan diterima dengan baik oleh pihak pembeli, maka surat yang menjadi bukti autentik adalah ....",
-        opts: ["Surat Jalan / Berita Acara Serah Terima", "Surat Penawaran", "Surat Permintaan Informasi", "Surat Perkenalan"],
+        q: "Jika sebuah instansi meneliti arsip surat sejak berdiri untuk menyusun buku profil sejarah perusahaan, fungsi surat yang dimanfaatkan adalah ....",
+        opts: ["Bukti historis", "Alat pengingat jangka pendek", "Surat jalan", "Surat pesanan"],
         ans: 0,
-        exp: "Surat Jalan atau Berita Acara Serah Terima (BAST) yang ditandatangani penerima menjadi bukti sah penyerahan barang."
+        exp: "Arsip surat lama merupakan sumber data historis perkembangan lembaga."
     },
     {
-        topic: "Etika dan Prinsip Korespondensi",
-        q: "Penggunaan istilah teknis atau singkatan yang tidak lazim dalam surat kepada masyarakat umum sebaiknya dihindari karena melanggar prinsip ....",
-        opts: ["Clear (Jelas dan mudah dipahami)", "Courteous (Sopan)", "Confidential (Rahasia)", "Commercial (Komersial)"],
+        topic: "Peranan Surat dalam Organisasi",
+        q: "Dalam sebuah organisasi, surat membantu melancarkan administrasi karena ....",
+        opts: ["Menyampaikan informasi resmi secara jelas dan meninggalkan jejak arsip", "Membuat setiap pegawai tidak perlu berkoordinasi", "Menghilangkan tanggung jawab tertulis", "Hanya dipakai saat keadaan darurat"],
         ans: 0,
-        exp: "Prinsip Clear mengharuskan bahasa surat mudah dimengerti penerima tanpa menimbulkan salah tafsir."
+        exp: "Surat menjadikan alur informasi resmi lebih tertib dan terdokumentasi."
     },
     {
-        topic: "Hakikat & Peran Surat",
-        q: "Dalam tata persuratan modern, surat elektronik (e-mail) resmi perusahaan tetap memiliki kedudukan yang sama dengan surat kertas apabila ....",
-        opts: ["Memenuhi kaidah bahasa resmi, identitas pengirim jelas, dan diarsipkan secara sistematis", "Dikirim menggunakan akun pribadi tanpa subjek pesan", "Ditulis dengan huruf kapital seluruhnya agar menarik perhatian", "Tidak mencantumkan identitas jabatan pengirim"],
+        topic: "Hakikat Surat",
+        q: "Salah satu perbedaan komunikasi melalui surat dengan percakapan langsung tatap muka adalah ....",
+        opts: ["Pada surat, pesan disusun terlebih dahulu secara tertulis dan tidak langsung mendapat respons lisan seketika", "Pada surat, bahasa tidak perlu dipahami penerima", "Percakapan tatap muka tidak memiliki pesan", "Surat tidak dapat digunakan untuk urusan resmi"],
         ans: 0,
-        exp: "E-mail dinas berfungsi sebagai surat resmi jika mengikuti standar korespondensi profesional dan terdokumentasi."
+        exp: "Surat berbentuk tertulis sehingga penyusunannya terencana dan tanggapannya tidak terjadi seketika seperti tatap muka."
     },
     {
-        topic: "Klasifikasi Surat",
-        q: "Surat yang dikirim oleh seseorang atas nama pribadi kepada instansi, misalnya surat lamaran pekerjaan atau surat izin tidak masuk kerja, termasuk jenis surat ....",
-        opts: ["Pribadi bersifat resmi (setengah resmi)", "Dinas pemerintah", "Niaga ekstern", "Rahasia negara"],
+        topic: "Jenis-Jenis Surat Berdasarkan Sifatnya",
+        q: "Mengapa surat bersifat rahasia tidak boleh diletakkan sembarangan di meja kerja terbuka?",
+        opts: ["Untuk mencegah kebocoran informasi kepada pihak yang tidak berhak", "Karena kertasnya mudah robek", "Agar tidak terkena debu ruangan", "Karena tidak memiliki nomor surat"],
         ans: 0,
-        exp: "Surat lamaran kerja atau surat izin ditulis oleh individu (pribadi) kepada lembaga sehingga tetap menggunakan bahasa baku/resmi."
+        exp: "Menjaga keamanan fisik dan akses surat rahasia mencegah kebocoran informasi sensitif."
+    },
+    {
+        topic: "Fungsi Surat dalam Organisasi",
+        q: "Surat balasan atas pertanyaan pelanggan yang berisi penjelasan produk secara lengkap dan sopan berperan sebagai ....",
+        opts: ["Alat komunikasi dan duta organisasi", "Bukti historis", "Buku agenda", "Surat kuasa"],
+        ans: 0,
+        exp: "Pelayanan melalui surat yang jelas dan ramah menjaga hubungan serta citra organisasi."
+    },
+    {
+        topic: "Fungsi dan Hakikat Surat",
+        q: "Pernyataan berikut yang benar mengenai fungsi surat dalam administrasi adalah ....",
+        opts: ["Surat dapat berfungsi sebagai bukti tertulis, alat pengingat, bukti historis, dan pedoman kerja", "Surat hanya berfungsi sebagai hiasan arsip", "Surat tidak memiliki nilai guna setelah dibaca", "Surat hanya berlaku untuk instansi pemerintah"],
+        ans: 0,
+        exp: "Fungsi surat mencakup bukti tertulis, bukti historis, alat pengingat, pedoman kerja, dan media komunikasi."
+    },
+    {
+        topic: "Jenis-Jenis Surat Berdasarkan Sifatnya",
+        q: "Klasifikasi surat berdasarkan sifatnya meliputi ....",
+        opts: ["Biasa, rahasia, dan sangat rahasia", "Pribadi, niaga, dan dinas", "Masuk, keluar, dan intern", "Kilat, segera, dan biasa"],
+        ans: 0,
+        exp: "Berdasarkan sifatnya (tingkat keamanan isi), surat dibedakan menjadi biasa, rahasia, dan sangat rahasia."
     },
 
-    // === SESI 2: BAGIAN SURAT, KAIDAH PENULISAN, BAHASA BISNIS & PENYUSUNAN SURAT (26 - 50) ===
+    // ================= SESI 2 (SOAL 26 - 50): BAGIAN SURAT, KAIDAH & BAHASA BISNIS =================
     {
         topic: "Bagian-Bagian Surat",
-        q: "Bagian paling atas pada surat dinas atau surat niaga yang memuat logo, nama instansi, alamat lengkap, nomor telepon, dan alamat surel disebut ....",
-        opts: ["Kepala surat (Kop surat)", "Hal/Perihal surat", "Alamat dalam", "Pembuka surat"],
+        q: "Bagian paling atas pada surat resmi atau surat bisnis yang memuat identitas organisasi seperti nama, alamat, dan kontak disebut ....",
+        opts: ["Kepala surat (kop surat)", "Salam penutup", "Tembusan", "Lampiran"],
         ans: 0,
-        exp: "Kepala surat atau kop surat berfungsi sebagai identitas resmi organisasi pengirim surat."
+        exp: "Kepala surat (kop surat) terletak di bagian paling atas sebagai identitas pengirim."
     },
     {
         topic: "Bagian-Bagian Surat",
-        q: "Apabila kepala surat (kop surat) sudah mencantumkan nama kota 'Jakarta', maka penulisan tanggal surat yang benar sesuai kaidah korespondensi adalah ....",
-        opts: ["15 Oktober 2026", "Jakarta, 15 Oktober 2026", "Jakarta, 15-10-2026", "15 Okt 2026, Jakarta"],
+        q: "Apabila nama kota sudah tercantum pada kop surat, maka penulisan tanggal surat yang tepat adalah ....",
+        opts: ["12 Oktober 2026", "Jakarta, 12 Oktober 2026", "12-10-2026 Jakarta", "Jakarta: 12 Okt 2026"],
         ans: 0,
-        exp: "Jika nama kota sudah tertera di kop surat, tanggal surat tidak perlu mengulang nama kota cukup ditulis tanggal, bulan (tidak disingkat), dan tahun."
+        exp: "Jika nama kota sudah ada di kop surat, tanggal surat cukup ditulis tanggal, nama bulan lengkap, dan tahun."
     },
     {
         topic: "Bagian-Bagian Surat",
-        q: "Fungsi utama pencantuman nomor surat pada surat dinas maupun surat bisnis adalah ....",
-        opts: ["Memudahkan pengarsipan, pelacakan, dan mengetahui jumlah surat yang keluar", "Menghias bagian atas surat agar terlihat penuh", "Menentukan tingkat kerahasiaan isi surat", "Menggantikan fungsi tanda tangan pimpinan"],
+        q: "Bagian surat yang memuat kode pengarsipan dan nomor urut surat untuk memudahkan pencatatan serta rujukan disebut ....",
+        opts: ["Nomor surat", "Salam pembuka", "Alamat dalam", "Tembusan"],
         ans: 0,
-        exp: "Nomor surat berfungsi sebagai kode klasifikasi arsip, referensi balasan, dan kontrol jumlah surat keluar."
+        exp: "Nomor surat membantu pengadministrasian, pengarsipan, dan penelusuran surat."
     },
     {
         topic: "Bagian-Bagian Surat",
-        q: "Bagian surat yang berfungsi memberikan petunjuk singkat kepada pembaca mengenai pokok persoalan yang dibahas dalam isi surat adalah ....",
-        opts: ["Hal / Perihal", "Lampiran", "Tembusan", "Inisial"],
+        q: "Bagian surat yang berfungsi menunjukkan pokok persoalan atau inti isi surat secara singkat disebut ....",
+        opts: ["Hal / Perihal", "Kepala surat", "Tanda tangan", "Lampiran"],
         ans: 0,
-        exp: "Hal/Perihal merangkum inti topik surat secara singkat sehingga penerima langsung tahu maksud surat."
+        exp: "Hal atau perihal memberikan gambaran singkat mengenai maksud utama surat."
+    },
+    {
+        topic: "Bagian-Bagian Surat",
+        q: "Bagian yang menunjukkan adanya dokumen atau berkas tambahan yang disertakan bersama surat disebut ....",
+        opts: ["Lampiran", "Perihal", "Nomor", "Kop surat"],
+        ans: 0,
+        exp: "Lampiran menyatakan berkas atau dokumen pelengkap yang dilampirkan bersama surat."
     },
     {
         topic: "Kaidah Penulisan Surat",
-        q: "Penulisan alamat tujuan (alamat dalam) pada surat resmi yang paling tepat sesuai PUEBI/EYD adalah ....",
-        opts: ["Yth. Direktur PT Maju Jaya\nJalan Sudirman No. 45\nJakarta Selatan", "Kepada Yth. Bapak Direktur PT Maju Jaya\nJl. Sudirman No. 45\nJakarta Selatan", "Kepada Yth:\nDirektur PT Maju Jaya\nDi tempat", "Yth. Bapak/Ibu Direktur PT. Maju Jaya\nJln. Sudirman 45\nJakarta"],
+        q: "Penulisan alamat tujuan pada surat resmi yang sesuai dengan kaidah bahasa Indonesia yang baku adalah ....",
+        opts: ["Yth. Kepala Bagian Umum\nJalan Merdeka No. 10\nBandung", "Kepada Yth: Kepala Bagian Umum\nJl. Merdeka 10\nBandung", "Kepada Yth.\nBapak Kepala Bagian Umum\nDi tempat", "Yth: Kepala Bagian Umum,\nJln. Merdeka No.10,"],
         ans: 0,
-        exp: "Penulisan alamat surat tidak menggunakan kata 'Kepada' bersamaan dengan 'Yth.', tidak memakai tanda titik dua setelah Yth., serta kata 'Jalan' ditulis lengkap."
+        exp: "Alamat surat tidak menggunakan 'Kepada' di depan 'Yth.', tidak memakai titik dua setelah 'Yth.', dan menulis 'Jalan' secara lengkap."
     },
     {
         topic: "Bagian-Bagian Surat",
-        q: "Bagian surat yang dicantumkan di pojok kiri bawah untuk memberitahukan bahwa salinan surat tersebut juga dikirimkan kepada pihak lain yang terkait adalah ....",
-        opts: ["Tembusan (CC)", "Lampiran", "Referensi", "Disposisi"],
+        q: "Bagian surat yang mencantumkan pihak lain yang juga diberikan salinan surat karena berkepentingan atau perlu mengetahui isinya disebut ....",
+        opts: ["Tembusan", "Lampiran", "Hal", "Tanggal surat"],
         ans: 0,
-        exp: "Tembusan (Carbon Copy) menunjukkan pihak-pihak lain yang turut menerima salinan surat sebagai informasi/koordinasi."
+        exp: "Tembusan dicantumkan di bagian bawah untuk memberitahu pihak lain yang menerima salinan surat."
     },
     {
         topic: "Bagian-Bagian Surat",
-        q: "Kode berupa huruf singkatan nama konseptor dan pengetik surat (misalnya: AR/dn) yang diletakkan di bagian paling bawah kiri surat disebut ....",
-        opts: ["Inisial", "Tembusan", "Nomor induk", "Paraf"],
+        q: "Penulisan salam pembuka dan salam penutup yang sesuai kaidah tanda baca adalah ....",
+        opts: ["Dengan hormat, dan Hormat kami,", "Dengan Hormat: dan Hormat Kami:", "Dengan hormat. dan Hormat kami.", "Dengan Hormat; dan Hormat kami;"],
         ans: 0,
-        exp: "Inisial berfungsi untuk mengetahui siapa konseptor (huruf kapital) dan siapa pengetik surat (huruf kecil) jika terjadi kesalahan."
+        exp: "Salam pembuka dan salam penutup menggunakan huruf kapital di awal kata pertama dan diakhiri tanda koma (,)."
     },
     {
         topic: "Bagian-Bagian Surat",
-        q: "Jika dalam sebuah surat tidak ada dokumen tambahan yang disertakan bersama surat tersebut, maka penulisan baris 'Lampiran' sebaiknya ....",
-        opts: ["Tidak perlu dicantumkan atau diisi tanda strip (-)", "Ditulis 'Lampiran: Kosong'", "Ditulis 'Lampiran: 0 berkas'", "Tetap ditulis 'Lampiran: 1 lembar'"],
+        q: "Isi surat yang baik umumnya disusun secara runtut meliputi bagian ....",
+        opts: ["Pembuka, isi pokok, dan penutup", "Kop, nomor, dan stempel", "Lampiran, tembusan, dan tanggal", "Alamat, salam, dan tanda tangan"],
         ans: 0,
-        exp: "Apabila tidak ada berkas yang dilampirkan, kata Lampiran boleh dihilangkan atau diberi tanda hubung (-)."
+        exp: "Isi surat terdiri atas paragraf pembuka, inti/pokok masalah, dan penutup."
     },
     {
-        topic: "Bahasa Surat Bisnis",
-        q: "Perhatikan kalimat penutup surat berikut: 'Atas perhatiannya, kami ucapkan banyak-banyak terima kasih.' Perbaikan kalimat yang efektif dan baku adalah ....",
-        opts: ["Atas perhatian Bapak/Ibu, kami mengucapkan terima kasih.", "Atas perhatiannya, kami haturkan beribu terima kasih.", "Demikian surat ini, atas perhatiannya diucapkan terima kasih.", "Atas perhatian Saudara sekalian, terima kasih banyak."],
+        topic: "Bagian-Bagian Surat",
+        q: "Pada bagian akhir surat resmi, unsur pengesahan yang menyatakan tanggung jawab penandatangan atas isi surat adalah ....",
+        opts: ["Tanda tangan beserta nama terang dan jabatan", "Nomor agenda surat masuk", "Kop surat instansi", "Daftar lampiran"],
         ans: 0,
-        exp: "Kata ganti '-nya' tidak tepat untuk menyapa orang kedua dalam surat resmi; gunakan sapaan 'Bapak/Ibu' atau 'Saudara', serta hindari bentuk berlebihan seperti 'banyak-banyak'."
-    },
-    {
-        topic: "Bahasa Surat Bisnis",
-        q: "Kalimat pembuka surat balasan yang paling tepat dan efektif dalam korespondensi bisnis adalah ....",
-        opts: ["Sehubungan dengan surat Saudara tanggal 5 Oktober 2026 Nomor 12/PNW/X/2026, dengan ini kami sampaikan ...", "Bersama surat ini kami mau membalas surat yang kemarin Saudara kirimkan kepada kami ...", "Dengan datangnya surat ini, kami beritahukan kepada Saudara bahwa ...", "Menindaklanjuti daripada surat Saudara yang telah kami terima tempohari ..."],
-        ans: 0,
-        exp: "Kalimat pembuka balasan harus menyebutkan tanggal dan nomor surat yang dibalas secara jelas dan baku."
+        exp: "Tanda tangan pejabat berwenang mengesahkan surat dan menunjukkan tanggung jawab resmi."
     },
     {
         topic: "Kaidah Penulisan Surat",
-        q: "Manakah ciri penulisan surat yang efektif dalam administrasi perkantoran?",
-        opts: ["Menggunakan kalimat aktif, kata baku, ejaan sesuai EYD, dan paragraf terstruktur", "Menggunakan kalimat panjang majemuk bertingkat agar terkesan ilmiah", "Menggunakan bahasa kiasan dan peribahasa untuk memperhalus maksud", "Mengulang-ulang informasi penting di setiap paragraf agar tidak lupa"],
+        q: "Ciri penulisan surat yang efektif dalam administrasi perkantoran adalah ....",
+        opts: ["Menggunakan bahasa baku, kalimat jelas, ringkas, dan tidak berbelit-belit", "Menggunakan bahasa gaul dan singkatan tidak resmi", "Menulis kalimat panjang tanpa tanda baca yang jelas", "Memperbanyak kata yang tidak perlu agar panjang"],
         ans: 0,
-        exp: "Surat efektif disusun dengan bahasa baku, ringkas, lugas, dan menggunakan struktur kalimat aktif yang mudah dipahami."
+        exp: "Surat yang efektif menggunakan bahasa baku, lugas, ringkas, dan mudah dipahami penerima."
     },
     {
         topic: "Bahasa Surat Bisnis",
-        q: "Dalam surat niaga, penggunaan frasa 'Bersama ini kami kirimkan...' berbeda dengan 'Dengan ini kami beritahukan...'. Frasa 'Bersama ini' tepat digunakan apabila ....",
-        opts: ["Ada berkas atau barang yang dilampirkan menyertai surat tersebut", "Surat tersebut tidak memiliki lampiran apa pun", "Surat berisi pemberitahuan lisan melalui telepon", "Surat ditujukan kepada internal perusahaan saja"],
+        q: "Manakah kalimat penutup surat bisnis yang paling tepat dan baku?",
+        opts: ["Atas perhatian dan kerja sama Bapak/Ibu, kami mengucapkan terima kasih.", "Atas perhatiannya, kami ucapkan banyak-banyak terima kasih ya.", "Demikian surat ini kami bikin, atas perhatiannya hatur nuhun.", "Sekian dan terima kasih sebesar-besarnya atas perhatiannya."],
         ans: 0,
-        exp: "'Bersama ini' digunakan jika ada lampiran/dokumen yang disertakan bersama surat; 'Dengan ini' digunakan jika tidak ada lampiran."
+        exp: "Kalimat tersebut sopan, baku, dan tidak menggunakan bentuk berlebihan seperti 'banyak-banyak'."
+    },
+    {
+        topic: "Bahasa Surat Bisnis",
+        q: "Kalimat pembuka surat balasan yang tepat dan jelas adalah ....",
+        opts: ["Menanggapi surat Saudara tanggal 8 Oktober 2026 Nomor 015/ADM/X/2026, bersama ini kami sampaikan ....", "Sehubungan dengan surat yang kemarin dikirim sama kamu, mau kasih tahu bahwa ....", "Dengan ini kami mau membalas surat itu yang isinya tentang ....", "Bersama surat ini kami kasih kabar soal surat yang lalu ...."],
+        ans: 0,
+        exp: "Merujuk tanggal dan nomor surat yang dibalas membuat komunikasi tertulis jelas dan tertib administrasi."
+    },
+    {
+        topic: "Kaidah Penulisan Surat",
+        q: "Penggunaan bahasa yang ambigu (bermakna ganda) dalam surat bisnis harus dihindari karena dapat ....",
+        opts: ["Menimbulkan kesalahpahaman dalam pelaksanaan pekerjaan atau transaksi", "Membuat surat terlihat lebih resmi", "Mempercepat proses pengarsipan", "Menambah jumlah lampiran surat"],
+        ans: 0,
+        exp: "Makna ganda dapat memicu salah tafsir dan kesalahan tindakan antara pengirim dan penerima."
     },
     {
         topic: "Langkah-Langkah Penyusunan Surat",
-        q: "Urutan langkah sistematis dalam penyusunan surat keluar yang benar adalah ....",
-        opts: ["Menentukan tujuan → Membuat konsep → Mengetik & menyunting → Menandatangani → Mengirim", "Mengetik surat → Menentukan tujuan → Meminta tanda tangan → Membuat konsep → Mengirim", "Membuat konsep → Mengirim surat → Menandatangani → Menyunting ejaan → Memberi nomor", "Memberi stempel → Membuat konsep → Mengetik → Menandatangani → Menyortir"],
+        q: "Langkah awal yang tepat sebelum mulai menulis atau mengetik sebuah surat adalah ....",
+        opts: ["Menentukan tujuan surat, penerima, dan pokok informasi yang akan disampaikan", "Langsung membubuhkan stempel pada kertas kosong", "Mengirimkan amplop tanpa isi", "Menyimpan surat ke lemari arsip"],
         ans: 0,
-        exp: "Penyusunan surat diawali dengan menetapkan maksud/tujuan, menyusun konsep, pengetikan dan pemeriksaan, penandatanganan, hingga pengiriman."
+        exp: "Menetapkan tujuan, sasaran penerima, dan pokok pesan menjadi pijakan utama sebelum menyusun konsep surat."
     },
     {
         topic: "Langkah-Langkah Penyusunan Surat",
-        q: "Tahap pemeriksaan kembali konsep surat yang telah diketik sebelum diajukan kepada pimpinan untuk ditandatangani (pengecekan ejaan, angka, dan format) disebut tahap ....",
-        opts: ["Editing / Penyuntingan", "Disposisi", "Klasifikasi", "Ekspedisi"],
+        q: "Setelah konsep surat selesai disusun dan diketik, tindakan penting sebelum surat dicetak final dan ditandatangani adalah ....",
+        opts: ["Memeriksa kembali ejaan, tanda baca, angka, dan kelengkapan bagian surat", "Langsung mengirimkannya tanpa dibaca ulang", "Menghapus bagian tanggal dan nomor surat", "Melipat surat sebelum diketik"],
         ans: 0,
-        exp: "Editing/penyuntingan memastikan tidak ada salah ketik (typo), kesalahan nominal, atau format sebelum ditandatangani pimpinan."
-    },
-    {
-        topic: "Bagian-Bagian Surat",
-        q: "Penulisan salam pembuka dan salam penutup yang sesuai dengan kaidah tanda baca bahasa Indonesia adalah ....",
-        opts: ["Dengan hormat, dan Hormat kami,", "Dengan hormat: dan Hormat kami:", "Dengan Hormat. dan Hormat Kami.", "Dengan hormat; dan Hormat kami;"],
-        ans: 0,
-        exp: "Pada salam pembuka dan salam penutup, huruf awal kata pertama kapital, kata kedua huruf kecil, dan diakhiri tanda koma (,)."
-    },
-    {
-        topic: "Bagian-Bagian Surat",
-        q: "Bentuk surat (letter style) yang seluruh bagiannya mulai dari tanggal, alamat dalam, salam pembuka, isi, hingga tanda tangan diketik rata mulai dari margin kiri disebut bentuk ....",
-        opts: ["Full Block Style (Lurus Penuh)", "Block Style (Lurus)", "Semi Block Style (Setengah Lurus)", "Indented Style (Lekuk)"],
-        ans: 0,
-        exp: "Full Block Style menempatkan seluruh elemen surat rata kiri tanpa lekukan paragraf."
-    },
-    {
-        topic: "Bagian-Bagian Surat",
-        q: "Bentuk surat resmi pemerintah di Indonesia pada umumnya menggunakan bentuk surat ....",
-        opts: ["Official Style (Bentuk Resmi Indonesia)", "Hanging Paragraph Style", "Full Block Style", "Simplified Style"],
-        ans: 0,
-        exp: "Instansi pemerintah menggunakan Official Style sesuai tata naskah dinas yang berlaku."
-    },
-    {
-        topic: "Kaidah Penulisan Surat",
-        q: "Penggunaan tanda titik (.) pada akhir singkatan gelar dan jabatan yang tepat pada bagian penandatanganan surat adalah ....",
-        opts: ["Drs. Hendra Wijaya, M.M.", "Drs Hendra Wijaya MM.", "Drs. Hendra Wijaya. M.M", "Drs, Hendra Wijaya, MM"],
-        ans: 0,
-        exp: "Gelar di depan nama diikuti titik (Drs.), dan gelar di belakang nama didahului tanda koma serta setiap unsur singkatan diikuti titik (M.M.)."
+        exp: "Pemeriksaan ulang mencegah kesalahan ketik, salah angka, atau bagian surat yang terlewat."
     },
     {
         topic: "Bahasa Surat Bisnis",
-        q: "Perhatikan kalimat berikut: 'Kami harap Bapak dapat melunasi tagihan tersebut paling lambat tanggal 30 November 2026.' Kalimat tersebut termasuk bagian ....",
-        opts: ["Isi surat (alinea inti)", "Alinea pembuka", "Salam penutup", "Tembusan surat"],
+        q: "Dalam korespondensi bisnis, pilihan kata yang sopan dan menghargai penerima penting dilakukan untuk ....",
+        opts: ["Menjaga hubungan kerja sama yang baik dan profesional", "Membuat surat terkesan kaku dan sulit dimengerti", "Menghindari pencantuman alamat tujuan", "Mengurangi kejelasan informasi"],
         ans: 0,
-        exp: "Pernyataan maksud utama surat (permintaan pelunasan beserta batas waktunya) merupakan bagian alinea isi."
+        exp: "Bahasa yang santun menjaga etika korespondensi dan membina hubungan baik dengan mitra."
     },
     {
         topic: "Kaidah Penulisan Surat",
-        q: "Mengapa pencantuman batas waktu (deadline) pada surat penawaran atau surat tagihan sangat penting dalam korespondensi bisnis?",
-        opts: ["Memberikan kepastian hukum dan mendorong penerima segera mengambil tindakan", "Agar surat terlihat lebih panjang dan formal", "Untuk menggantikan fungsi nomor surat", "Supaya surat dapat diklasifikasikan sebagai surat rahasia"],
+        q: "Penulisan nama bulan pada tanggal surat resmi yang tepat adalah ....",
+        opts: ["November (ditulis lengkap, huruf awal kapital)", "Nopember (tidak baku)", "Nov. (disingkat sembarangan)", "11 (hanya angka tanpa nama bulan)"],
         ans: 0,
-        exp: "Batas waktu memberikan kejelasan jadwal transaksi dan kepastian komitmen kedua belah pihak."
-    },
-    {
-        topic: "Bagian-Bagian Surat",
-        q: "Pada surat yang memiliki lebih dari satu halaman, informasi yang wajib dicantumkan pada bagian atas halaman kedua dan seterusnya adalah ....",
-        opts: ["Nomor halaman, nomor surat/singkatan penerima, dan tanggal surat", "Kop surat lengkap beserta logo berwarna", "Tanda tangan dan stempel basah instansi", "Daftar tembusan dan inisial pengetik"],
-        ans: 0,
-        exp: "Halaman lanjutan tidak memakai kop surat penuh, melainkan tajuk halaman lanjutan (nomor halaman, nomor surat/tujuan, dan tanggal)."
+        exp: "Sesuai kaidah bahasa Indonesia baku, penulisan yang benar adalah 'November' dan ditulis lengkap pada tanggal surat resmi."
     },
     {
         topic: "Bahasa Surat Bisnis",
-        q: "Kata tidak baku sering ditemukan dalam draf surat. Manakah pasangan kata baku yang tepat untuk digunakan dalam surat resmi?",
-        opts: ["Jadwal, kuitansi, analisis, sistem", "Jadual, kwitansi, analisa, sistim", "Jadwal, kwitansi, analisis, sistem", "Jadual, kuitansi, analisa, sistem"],
+        q: "Kalimat manakah yang paling ringkas dan efektif dalam surat pemberitahuan?",
+        opts: ["Rapat koordinasi akan dilaksanakan pada hari Kamis, 22 Oktober 2026 pukul 13.00 WIB.", "Kami beritahukan bahwa rapat koordinasi akan dilaksanakan pada hari Kamis, 22 Oktober 2026 pukul 13.00 WIB, dan diharapkan dapat hadir.", "Bersama ini kami ingin memberitahukan kepada Bapak/Ibu sekalian bahwa nanti akan ada rapat koordinasi.", "Sehubungan dengan hal tersebut, maka rapat koordinasi dilaksanakan pada hari Kamis nanti."],
         ans: 0,
-        exp: "Sesuai KBBI, bentuk baku yang benar adalah jadwal, kuitansi, analisis, dan sistem."
+        exp: "Kalimat pertama langsung menyampaikan informasi inti (kegiatan, hari/tanggal, dan waktu) secara padat dan jelas."
+    },
+    {
+        topic: "Bagian-Bagian Surat",
+        q: "Mengapa bagian 'Hal/Perihal' sebaiknya ditulis singkat dan jelas?",
+        opts: ["Agar pembaca dan petugas pengarsipan langsung mengetahui pokok isi surat", "Agar memenuhi ruang kosong di bagian atas surat", "Untuk menggantikan tanda tangan pimpinan", "Supaya tidak perlu menulis alamat tujuan"],
+        ans: 0,
+        exp: "Perihal yang ringkas membantu pembaca memahami topik surat dengan cepat dan memudahkan klasifikasi arsip."
     },
     {
         topic: "Langkah-Langkah Penyusunan Surat",
-        q: "Sebelum konsep surat diketik rapi pada kertas berkop, konseptor wajib meminta persetujuan konsep kepada pimpinan yang ditandai dengan pembubuhan ....",
-        opts: ["Paraf pimpinan pada lembar konsep surat", "Stempel dinas pada amplop surat", "Nomor agenda surat masuk", "Materai Rp10.000 pada halaman belakang"],
+        q: "Urutan kerja penyusunan surat yang logis meliputi ....",
+        opts: ["Merencanakan isi → membuat konsep → mengetik & memeriksa → mengesahkan/mengirim", "Mengirim → memeriksa → mengetik → merencanakan isi", "Mengetik → mengirim → membuat konsep → memeriksa", "Memeriksa → mengirim → merencanakan → mengetik"],
         ans: 0,
-        exp: "Persetujuan konsep (acc) ditandai dengan paraf pimpinan sebelum naskah dicetak bersih untuk ditandatangani."
+        exp: "Penyusunan surat berjalan sistematis dari perencanaan isi, pembuatan draf/konsep, penyuntingan, hingga pengesahan dan pengiriman."
     },
     {
-        topic: "Bagian-Bagian Surat",
-        q: "Letak penulisan 'Hal' pada surat bentuk resmi Indonesia baru (Permendagri / tata naskah dinas terkini) berada di ....",
-        opts: ["Di bawah Nomor dan Lampiran pada sisi kiri atas sebelum alamat tujuan", "Di tengah halaman tepat di bawah kop surat dengan huruf kapital tebal", "Di bawah salam pembuka sebelum paragraf pertama", "Di sebelah kanan sejajar dengan tanda tangan pimpinan"],
+        topic: "Kaidah Penulisan Surat",
+        q: "Dalam penulisan surat resmi, penggunaan singkatan kata sebaiknya ....",
+        opts: ["Dibatasi pada singkatan yang sudah lazim dan baku sesuai kaidah", "Dibuat sendiri oleh penulis surat", "Dipakai di seluruh bagian surat termasuk nama jalan", "Digunakan untuk mengganti semua istilah penting"],
         ans: 0,
-        exp: "Dalam tata naskah dinas resmi Indonesia modern, Nomor, Lampiran, dan Hal disusun berurutan ke bawah di kiri atas."
+        exp: "Hanya gunakan singkatan baku yang umum dan jelas agar tidak membingungkan penerima."
     },
     {
         topic: "Bahasa Surat Bisnis",
-        q: "Dalam surat pengaduan (klaim) atas kerusakan barang kiriman, sikap dan bahasa yang paling profesional digunakan oleh pembeli adalah ....",
-        opts: ["Objektif, sopan, menyertakan bukti faktur/foto kerusakan, dan mengajukan solusi", "Menggunakan nada marah dan mengancam akan memviralkan penjual", "Menyalahkan kurir tanpa mencantumkan nomor pesanan barang", "Meminta ganti rugi secara lisan tanpa rincian barang yang rusak"],
+        q: "Apabila sebuah surat tidak menyertakan berkas tambahan apa pun, penulisan bagian Lampiran yang tepat adalah ....",
+        opts: ["Dihapus atau diberi tanda hubung (-)", "Ditulis 'Lampiran: 10 lembar'", "Ditulis 'Lampiran: Wajib ada'", "Diisi nama pimpinan"],
         ans: 0,
-        exp: "Surat klaim yang efektif bersifat objektif, faktual dengan bukti transaksi, tetap santun, dan menawarkan solusi penyelesaian."
+        exp: "Jika tidak ada lampiran, bagian tersebut tidak perlu diisi jumlah berkas atau cukup diberi tanda strip (-)."
+    },
+    {
+        topic: "Bagian-Bagian Surat",
+        q: "Letak penulisan tembusan pada surat resmi umumnya berada di ....",
+        opts: ["Bagian bawah sebelah kiri setelah bagian penandatanganan", "Bagian paling atas di atas kop surat", "Di tengah paragraf pembuka", "Di sebelah kanan tanggal surat"],
+        ans: 0,
+        exp: "Tembusan ditempatkan di bagian bawah kiri surat setelah blok tanda tangan."
+    },
+    {
+        topic: "Bahasa Surat Bisnis",
+        q: "Tujuan utama menerapkan kaidah penulisan dan bahasa surat yang efektif adalah ....",
+        opts: ["Agar pesan diterima secara tepat, cepat dipahami, dan menimbulkan tanggapan sesuai harapan", "Agar surat menjadi panjang dan rumit", "Agar tidak perlu menyertakan identitas pengirim", "Agar mengabaikan etika kepada penerima"],
+        ans: 0,
+        exp: "Bahasa yang efektif memastikan pesan tersampaikan akurat dan mudah ditindaklanjuti."
     },
 
-    // === SESI 3: PROSEDUR PENANGANAN SURAT MASUK, SURAT KELUAR & SURAT RAHASIA (51 - 75) ===
+    // ================= SESI 3 (SOAL 51 - 75): PROSEDUR SURAT MASUK, SURAT KELUAR & SURAT RAHASIA =================
     {
         topic: "Prosedur Penanganan Surat Masuk",
-        q: "Urutan tahapan penanganan surat masuk sistem buku agenda yang benar adalah ....",
-        opts: ["Penerimaan → Penyortiran → Pembukaan sampul → Pencatatan → Pengarahan/Disposisi → Penyampaian", "Pencatatan → Penerimaan → Penyampaian → Pembukaan sampul → Penyortiran → Disposisi", "Penyortiran → Disposisi → Penerimaan → Pencatatan → Pembukaan sampul → Penyampaian", "Pembukaan sampul → Pencatatan → Penerimaan → Penyortiran → Penyampaian → Disposisi"],
+        q: "Urutan prosedur penanganan surat masuk yang tepat secara umum adalah ....",
+        opts: ["Penerimaan → Penyortiran → Pembukaan sampul → Pencatatan → Pengarahan/Disposisi → Penyampaian & Penyimpanan", "Pencatatan → Penyimpanan → Penerimaan → Pembukaan sampul → Penyortiran", "Penyampaian → Pencatatan → Penerimaan → Penyortiran → Pembukaan sampul", "Pembukaan sampul → Penyimpanan → Pencatatan → Penerimaan → Penyortiran"],
         ans: 0,
-        exp: "Prosedur baku surat masuk dimulai dari menerima, menyortir, membuka sampul, mencatat di buku agenda, mengarahkan/disposisi, lalu menyampaikan."
+        exp: "Surat masuk diterima, disortir, dibuka sampulnya (untuk surat dinas biasa/penting), dicatat, diarahkan/didisposisi, lalu disampaikan dan diarsipkan."
     },
     {
         topic: "Prosedur Surat Masuk",
-        q: "Mengapa pencatatan surat masuk ke dalam Buku Agenda atau sistem pencatatan elektronik sangat penting dilakukan dalam administrasi kantor?",
-        opts: ["Sebagai bukti autentik penerimaan surat dan memudahkan pelacakan posisi surat", "Agar petugas administrasi terlihat memiliki banyak pekerjaan harian", "Untuk menggantikan peran lembar disposisi dari pimpinan", "Supaya surat rahasia dapat dibaca oleh seluruh staf kantor"],
+        q: "Mengapa pencatatan surat masuk perlu dilakukan sebelum surat diteruskan ke unit pengolah?",
+        opts: ["Agar setiap surat terdata, mudah dilacak keberadaannya, dan ada bukti penerimaannya", "Agar sampul surat bisa dibuang langsung", "Agar surat tidak perlu dibaca pimpinan", "Agar nomor surat pengirim diubah"],
         ans: 0,
-        exp: "Pencatatan berfungsi sebagai alat kontrol, bukti bahwa surat benar-benar telah diterima, dan mempermudah penelusuran arsip."
+        exp: "Pencatatan menjadi alat kontrol administrasi sehingga alur surat terpantau dan mudah ditelusuri."
     },
     {
         topic: "Penanganan Surat Rahasia",
-        q: "Petugas penerima surat menemukan sebuah amplop tertutup bertuliskan 'RAHASIA' yang ditujukan langsung kepada Direktur Utama. Tindakan yang tepat dilakukan petugas tersebut adalah ....",
-        opts: ["Mencatat nomor dan alamat pengirim pada sampul luar tanpa membuka amplop, lalu menyerahkan langsung kepada Direktur", "Membuka amplop secara hati-hati untuk memeriksa isi surat sebelum dicatat di buku agenda", "Menyimpan surat tersebut di laci meja hingga Direktur menanyakannya", "Membacakan isi surat kepada kepala bagian administrasi untuk meminta arahan"],
+        q: "Petugas administrasi menerima surat masuk yang berlabel 'RAHASIA' dan ditujukan kepada kepala divisi. Tindakan yang paling tepat adalah ....",
+        opts: ["Mencatat informasi luar yang diperlukan tanpa membuka isinya, lalu meneruskan tertutup kepada yang berhak", "Membuka amplop dan membaca seluruh isi surat di depan rekan kerja", "Menyalin isi surat dan membagikannya ke semua staf", "Menyimpannya tanpa memberi tahu penerima"],
         ans: 0,
-        exp: "Surat rahasia dan surat pribadi tidak boleh dibuka oleh petugas penerima; cukup dicatat data luarnya lalu diserahkan tertutup kepada yang berhak."
+        exp: "Surat rahasia harus dijaga kerahasiaannya dan hanya dibuka oleh pihak yang berwenang."
     },
     {
         topic: "Penanganan Surat Rahasia",
-        q: "Dalam tata persuratan, surat yang diklasifikasikan sebagai 'Sangat Rahasia' (SR) dikirim menggunakan pengamanan sampul sebanyak ....",
-        opts: ["Tiga lapis sampul (sampul pertama dan kedua bertuliskan Sangat Rahasia, sampul luar polos)", "Satu lapis sampul berwarna merah mencolok", "Dua lapis sampul tanpa tulisan apa pun", "Empat lapis sampul plastik transparan"],
+        q: "Dalam penanganan surat rahasia atau sangat rahasia, aspek yang paling utama diperhatikan oleh petugas adalah ....",
+        opts: ["Kerahasiaan isi dan pembatasan akses hanya kepada pihak yang berhak", "Kecepatan mempublikasikan isi surat", "Penggunaan kertas warna-warni", "Menulis ringkasan isi di bagian luar amplop"],
         ans: 0,
-        exp: "Surat Sangat Rahasia menggunakan sampul rangkap tiga agar kerahasiaannya terjaga maksimal selama proses pengiriman."
+        exp: "Kerahasiaan dan pengendalian akses adalah prinsip utama dalam menangani surat rahasia."
     },
     {
         topic: "Prosedur Penanganan Surat Masuk",
-        q: "Pada tahap penyortiran surat masuk, petugas memisahkan surat ke dalam kelompok surat dinas biasa, surat dinas penting, surat rahasia, dan surat pribadi. Tujuan utama penyortiran ini adalah ....",
-        opts: ["Menentukan prioritas penanganan dan pihak yang berhak membukanya", "Menghitung berat total surat yang masuk setiap hari", "Membuang surat yang dianggap tidak menarik", "Mengelompokkan surat berdasarkan warna amplopnya"],
+        q: "Tahap penyortiran pada penanganan surat masuk dilakukan untuk ....",
+        opts: ["Memisahkan surat berdasarkan sifat, tingkat kepentingan, atau tujuannya", "Menghitung jumlah perangko saja", "Menghapus isi surat yang panjang", "Menghancurkan amplop sebelum surat dicatat"],
         ans: 0,
-        exp: "Penyortiran memisahkan surat berdasarkan sifat dan urgensinya sehingga surat penting/segera dapat diproses lebih dulu."
+        exp: "Penyortiran mengelompokkan surat agar penanganannya sesuai dengan sifat dan urgensinya."
     },
     {
         topic: "Prosedur Penanganan Surat Masuk",
-        q: "Lembaran kertas yang dilampirkan pada surat masuk sebagai tempat pimpinan menuliskan instruksi singkat mengenai tindak lanjut surat kepada bawahan disebut ....",
-        opts: ["Lembar Disposisi", "Buku Ekspedisi", "Kartu Kendali", "Buku Agenda Tunggal"],
+        q: "Lembar yang digunakan pimpinan untuk menuliskan catatan atau instruksi tindak lanjut atas surat masuk disebut ....",
+        opts: ["Lembar disposisi", "Surat jalan", "Daftar hadir", "Kuitansi"],
         ans: 0,
-        exp: "Lembar disposisi digunakan pimpinan untuk memberi arahan tindak lanjut surat tanpa perlu mencoret-coret surat asli."
+        exp: "Lembar disposisi memuat instruksi pimpinan terkait tindak lanjut surat kepada bagian/pegawai terkait."
     },
     {
         topic: "Prosedur Penanganan Surat Masuk",
-        q: "Setelah pimpinan memberikan disposisi pada surat masuk, petugas menyampaikan surat tersebut kepada unit pengolah yang dituju disertai buku bukti serah terima internal yang disebut ....",
-        opts: ["Buku Ekspedisi Intern", "Buku Agenda Kembar", "Buku Tamu", "Buku Kas Harian"],
+        q: "Saat membuka amplop surat masuk, hal yang perlu diperhatikan oleh petugas adalah ....",
+        opts: ["Membukanya dengan hati-hati agar isi surat dan lampirannya tidak terpotong atau tertinggal", "Merobek amplop secara kasar dari bagian tengah", "Mengabaikan lampiran yang ada di dalam amplop", "Mencoret alamat penerima pada sampul"],
         ans: 0,
-        exp: "Buku Ekspedisi Intern digunakan untuk mencatat penyerahan surat di dalam kantor dan meminta tanda tangan penerima sebagai bukti."
+        exp: "Membuka sampul secara hati-hati menjaga keutuhan surat dan memastikan lampiran tidak tertinggal."
     },
     {
         topic: "Prosedur Penanganan Surat Masuk",
-        q: "Saat membuka sampul surat masuk biasa, petugas harus memeriksa kelengkapan isi amplop. Apabila terdapat lampiran yang dijanjikan dalam surat tetapi ternyata tidak ada di dalam amplop, langkah yang harus dilakukan adalah ....",
-        opts: ["Mencatat kekurangan lampiran tersebut pada surat/buku agenda dan segera menghubungi pengirim", "Menyimpan surat tersebut tanpa memberi tahu siapa pun", "Membuat sendiri lampiran tiruan agar terlihat lengkap", "Langsung membuang surat karena dianggap tidak sah"],
+        q: "Apabila pada surat masuk tertulis ada 2 lampiran, namun saat dibuka hanya ada 1 lampiran, langkah yang tepat adalah ....",
+        opts: ["Mencatat kekurangan lampiran tersebut dan mengonfirmasikan kepada pihak pengirim", "Menyembunyikan kekurangannya agar tidak ketahuan", "Memalsukan dokumen yang kurang", "Menganggap surat tidak pernah datang"],
         ans: 0,
-        exp: "Petugas wajib mencatat ketidaksesuaian lampiran dan segera mengonfirmasi pengirim agar dokumen lengkap."
-    },
-    {
-        topic: "Prosedur Penanganan Surat Masuk",
-        q: "Pada penanganan surat masuk pola baru (sistem kartu kendali), surat yang isinya mengandung informasi penting dan memerlukan tindak lanjut kebijakan dicatat menggunakan ....",
-        opts: ["Kartu Kendali (3 rangkap: putih, kuning, merah)", "Lembar Pengantar Surat Biasa", "Kartu Pos", "Buku Kas"],
-        ans: 0,
-        exp: "Sistem pola baru menggunakan Kartu Kendali 3 rangkap untuk surat penting agar distribusi dan pengendaliannya lebih cepat."
+        exp: "Ketidaksesuaian lampiran wajib dicatat dan dikonfirmasi agar administrasi akurat."
     },
     {
         topic: "Prosedur Penanganan Surat Keluar",
-        q: "Alur penanganan surat keluar setelah surat ditandatangani oleh pimpinan adalah ....",
-        opts: ["Pemberian nomor & cap dinas → Pencatatan di Buku Agenda Surat Keluar → Penyampulan → Pengiriman", "Pengiriman → Pemberian nomor → Pencatatan di Buku Agenda → Penyampulan", "Penyampulan → Pemberian stempel → Pengiriman → Penandatanganan", "Pencatatan di Buku Tamu → Penyampulan → Pemberian nomor → Pengarsipan"],
+        q: "Alur penanganan surat keluar yang benar meliputi ....",
+        opts: ["Penyusunan konsep → pengetikan & persetujuan/penandatanganan → pencatatan & pengarsipan pertinggal → pengiriman", "Pengiriman → pencatatan → penandatanganan → penyusunan konsep", "Penyampulan → penyusunan konsep → pengiriman → pencatatan", "Pengarsipan → pengiriman → pengetikan → penyusunan konsep"],
         ans: 0,
-        exp: "Setelah ditandatangani pimpinan, surat diberi nomor dan stempel dinas, dicatat di buku agenda keluar, disampul, lalu dikirim."
-    },
-    {
-        topic: "Penanganan Surat Keluar",
-        q: "Sebelum surat keluar dimasukkan ke dalam amplop dan dikirimkan, petugas administrasi wajib membuat salinan atau menyimpan lembar kedua surat tersebut sebagai ....",
-        opts: ["Pertinggal (arsip) kantor pengirim", "Bahan promosi di media sosial", "Lampiran buku ekspedisi", "Surat masuk baru"],
-        ans: 0,
-        exp: "Lembar pertinggal wajib disimpan sebagai arsip bukti bahwa instansi telah mengirimkan surat tersebut."
+        exp: "Surat keluar disusun konsepnya, diperiksa dan ditandatangani, dicatat/diarsipkan pertinggalnya, lalu dikirim."
     },
     {
         topic: "Prosedur Penanganan Surat Keluar",
-        q: "Pemberian cap atau stempel dinas pada surat keluar yang benar dibubuhkan pada bagian ....",
-        opts: ["Sebelah kiri tanda tangan pimpinan dan sedikit mengenai tanda tangan tersebut", "Tepat di atas nama terang dan gelar pimpinan hingga menutupi tulisan", "Di pojok kanan atas di samping tanggal surat", "Di bagian tengah kop surat"],
+        q: "Mengapa kantor perlu menyimpan salinan atau lembar pertinggal dari setiap surat keluar yang dikirim?",
+        opts: ["Sebagai arsip dan bukti bahwa organisasi telah mengirimkan surat tersebut", "Karena kertas surat keluar tidak boleh dikirim ke penerima", "Untuk menggantikan fungsi tanda tangan pimpinan", "Agar nomor surat tidak perlu dicatat"],
         ans: 0,
-        exp: "Stempel dinas dibubuhkan di sebelah kiri tanda tangan dan sedikit menyentuh goresan tanda tangan sebagai pengesahan resmi."
+        exp: "Lembar pertinggal menjadi arsip bukti pengiriman dan memudahkan pelacakan komunikasi keluar."
     },
     {
         topic: "Prosedur Penanganan Surat Keluar",
-        q: "Buku yang digunakan untuk mencatat pengiriman surat keluar melalui kurir atau petugas pos serta meminta tanda tangan/cap penerima sebagai bukti pengiriman adalah ....",
-        opts: ["Buku Ekspedisi Ekstern", "Buku Agenda Surat Masuk", "Lembar Disposisi", "Kartu Indeks"],
+        q: "Pembubuhan cap atau stempel instansi pada surat keluar berfungsi untuk ....",
+        opts: ["Memberikan keabsahan/pengesahan resmi surat bersama tanda tangan pejabat", "Menghias sudut kanan atas surat", "Menutup bagian tanggal surat", "Menggantikan nama instansi pada kop"],
         ans: 0,
-        exp: "Buku Ekspedisi Ekstern mencatat pengiriman surat ke pihak luar dan menjadi bukti surat telah diterima tujuan."
+        exp: "Cap/stempel resmi bersama tanda tangan memperkuat keabsahan surat dinas/organisasi."
+    },
+    {
+        topic: "Prosedur Penanganan Surat Keluar",
+        q: "Buku atau catatan yang digunakan untuk mencatat penyerahan/pengiriman surat kepada pihak lain serta memuat bukti terima disebut ....",
+        opts: ["Buku ekspedisi", "Buku kas", "Buku tamu", "Kartu stok"],
+        ans: 0,
+        exp: "Buku ekspedisi mencatat pengiriman/penerimaan surat sebagai bukti serah terima."
     },
     {
         topic: "Prosedur Penanganan Surat Masuk",
-        q: "Buku agenda yang digunakan untuk mencatat surat masuk dan surat keluar sekaligus dalam satu buku dengan nomor urut yang berlanjut terus disebut ....",
-        opts: ["Buku Agenda Tunggal", "Buku Agenda Berpasangan", "Buku Agenda Kembar", "Buku Ekspedisi"],
+        q: "Buku agenda yang digunakan untuk mencatat surat masuk dan surat keluar dalam pencatatan administrasi disebut ....",
+        opts: ["Buku agenda", "Buku jurnal", "Buku besar", "Buku panduan"],
         ans: 0,
-        exp: "Buku Agenda Tunggal menggabungkan pencatatan surat masuk dan keluar dalam satu buku secara kronologis."
-    },
-    {
-        topic: "Prosedur Penanganan Surat Masuk",
-        q: "Stempel yang dibubuhkan pada bagian kosong surat masuk oleh petugas pencatat yang berisi tanggal diterima, nomor agenda, dan diteruskan kepada siapa disebut ....",
-        opts: ["Stempel Agenda (Cap Terima)", "Stempel Dinas Instansi", "Stempel Lunas", "Stempel Rahasia"],
-        ans: 0,
-        exp: "Stempel agenda menandai kapan surat diterima dan nomor urut pencatatannya."
+        exp: "Buku agenda dipakai untuk mencatat keluar masuknya surat secara tertib dan kronologis."
     },
     {
         topic: "Penanganan Surat Rahasia",
-        q: "Apabila sebuah surat masuk memiliki klasifikasi 'Segera / Kilat', tindakan prioritas yang harus dilakukan dalam prosedur penanganannya adalah ....",
-        opts: ["Mendahulukan pencatatan dan penyampaiannya kepada pimpinan dibandingkan surat biasa", "Menunggu hingga semua surat biasa selesai diproses pada sore hari", "Menyimpannya langsung ke dalam lemari arsip tanpa disposisi", "Mengembalikannya kepada pengirim"],
+        q: "Jika sebuah surat masuk bersifat rahasia, bagaimana sebaiknya proses distribusinya kepada pejabat yang dituju?",
+        opts: ["Disampaikan secara langsung/terbatas dan terjaga kerahasiaannya", "Diumumkan di grup umum seluruh pegawai", "Diletakkan di rak terbuka ruang tunggu", "Dibacakan oleh petugas penerima surat"],
         ans: 0,
-        exp: "Surat bersifat kilat/segera menyangkut tenggat waktu mendesak sehingga harus diprioritaskan distribusinya."
+        exp: "Distribusi surat rahasia harus terkendali agar hanya sampai ke pihak yang berwenang."
+    },
+    {
+        topic: "Prosedur Penanganan Surat Masuk",
+        q: "Langkah terakhir setelah surat masuk selesai diproses dan ditindaklanjuti sesuai disposisi adalah ....",
+        opts: ["Menyimpan surat ke dalam tempat/sistem penyimpanan arsip secara tertib", "Membuang surat ke tempat sampah umum", "Mengirim kembali ke pengirim tanpa alasan", "Menghapus catatan pada buku agenda"],
+        ans: 0,
+        exp: "Surat yang telah selesai ditindaklanjuti perlu diarsipkan agar aman dan mudah ditemukan kembali."
     },
     {
         topic: "Prosedur Penanganan Surat Keluar",
-        q: "Cara melipat surat resmi untuk dimasukkan ke dalam amplop ukuran panjang standar (DL) agar terlihat rapi dan saat dibuka langsung terbaca bagian kepalanya adalah lipatan ....",
-        opts: ["Lipatan baku (Standard Fold) atau lipatan baku rendah (Low Standard Fold)", "Lipatan akordeon berulang enam kali", "Lipatan segitiga kecil", "Tidak perlu dilipat dan dipaksa masuk ke amplop kecil"],
+        q: "Sebelum memasukkan surat keluar ke dalam amplop, petugas perlu memastikan ....",
+        opts: ["Surat sudah ditandatangani, diberi nomor, dilampirkan berkas pendukung jika ada, dan alamat tujuan benar", "Amplop belum ditulis alamat tujuannya", "Isi surat masih berupa coretan kasar", "Nomor surat dikosongkan"],
         ans: 0,
-        exp: "Standard Fold membagi kertas menjadi tiga bagian sama besar secara horizontal sehingga pas dengan amplop DL."
+        exp: "Kelengkapan tanda tangan, nomor, lampiran, dan alamat wajib dicek sebelum penyampulan."
     },
     {
         topic: "Prosedur Penanganan Surat Masuk",
-        q: "Dalam sistem pola baru, unit yang bertugas menerima, mencatat, dan mengendalikan seluruh surat masuk dan keluar di satu pintu dalam sebuah organisasi disebut ....",
-        opts: ["Unit Kearsipan / Tata Usaha (Sentralisasi)", "Unit Pengolah", "Unit Produksi", "Unit Pemasaran"],
+        q: "Surat pribadi yang salah kirim ke kantor dan ditujukan kepada nama perorangan secara pribadi sebaiknya diperlakukan dengan cara ....",
+        opts: ["Tidak dibuka sembarangan dan diserahkan kepada yang bersangkutan atau dikembalikan sesuai ketentuan", "Dibuka untuk dibaca isinya oleh petugas", "Difotokopi lalu dibagikan", "Dibuang karena bukan surat dinas"],
         ans: 0,
-        exp: "Unit kearsipan bertindak sebagai pusat pengendali arus masuk dan keluarnya dokumen kantor."
+        exp: "Menghormati privasi surat pribadi merupakan bagian dari etika penanganan surat."
     },
     {
-        topic: "Prosedur Penanganan Surat Masuk",
-        q: "Apa fungsi 'Kartu Indeks' dalam rangkaian pengelolaan surat masuk dan penyimpanan arsip?",
-        opts: ["Sebagai sarana bantu menemukan kembali surat dengan cepat berdasarkan subjek/nama", "Sebagai bukti pembayaran biaya pengiriman pos", "Sebagai pengganti amplop surat rahasia", "Sebagai surat tugas kurir pengantar"],
+        topic: "Prosedur Penanganan Surat Keluar",
+        q: "Manfaat utama dari tertibnya prosedur penanganan surat masuk dan surat keluar di kantor adalah ....",
+        opts: ["Arus informasi teratur, tidak ada surat tercecer, dan arsip mudah ditemukan", "Menambah tumpukan kertas yang tidak terpakai", "Memperlambat pelayanan kepada pihak lain", "Menghilangkan tanggung jawab pegawai"],
         ans: 0,
-        exp: "Kartu indeks membantu petugas menemukan lokasi penyimpanan arsip surat secara cepat."
-    },
-    {
-        topic: "Penanganan Surat Keluar",
-        q: "Pada amplop surat keluar yang ditujukan kepada instansi lain, informasi yang wajib tercantum di bagian depan amplop adalah ....",
-        opts: ["Kop/identitas pengirim di kiri atas dan alamat lengkap tujuan yang jelas di kanan bawah", "Hanya nama kota tujuan tanpa nama jalan", "Isi ringkasan surat secara lengkap di bagian depan amplop", "Nomor rekening pribadi pengetik surat"],
-        ans: 0,
-        exp: "Amplop harus mencantumkan identitas pengirim (untuk retur jika gagal kirim) dan alamat tujuan lengkap."
-    },
-    {
-        topic: "Prosedur Penanganan Surat Masuk",
-        q: "Ketika membuka amplop surat masuk menggunakan pembuka surat (letter opener), bagian amplop yang sebaiknya dibuka adalah ....",
-        opts: ["Bagian atas atau samping kanan amplop secara perlahan agar isi surat tidak terpotong", "Bagian tengah amplop dengan cara merobeknya", "Bagian depan tempat alamat tujuan tertulis", "Tidak perlu dibuka sama sekali untuk semua jenis surat"],
-        ans: 0,
-        exp: "Membuka di sisi tepi/atas mencegah terpotongnya lembaran surat atau cek/dokumen penting di dalamnya."
-    },
-    {
-        topic: "Prosedur Penanganan Surat Masuk",
-        q: "Setelah unit pengolah selesai menindaklanjuti isi surat masuk sesuai disposisi pimpinan, langkah akhir dalam siklus penanganan surat adalah ....",
-        opts: ["Menyerahkan surat ke bagian arsip untuk disimpan sesuai sistem penyimpanan yang berlaku", "Membuang surat ke mesin penghancur kertas (paper shredder)", "Mengirimkan kembali surat asli kepada pengirim", "Menempelkan surat di dinding ruang rapat"],
-        ans: 0,
-        exp: "Surat yang telah selesai diproses wajib diarsipkan agar sewaktu-waktu dapat ditemukan kembali."
+        exp: "Prosedur yang tertib menjaga kelancaran informasi dan keteraturan arsip."
     },
     {
         topic: "Penanganan Surat Rahasia",
-        q: "Mengapa surat rahasia menggunakan sampul rangkap dua (atau tiga untuk sangat rahasia)?",
-        opts: ["Agar jika sampul terluar rusak atau terbuka tidak sengaja, kerahasiaan isi surat tetap terlindungi sampul dalam", "Untuk menambah berat surat agar biaya kirim lebih mahal", "Agar amplop terlihat lebih tebal dan mewah", "Karena peraturan kantor pos melarang penggunaan satu amplop"],
+        q: "Mengapa surat sangat rahasia memerlukan tingkat pengamanan lebih ketat dibandingkan surat biasa?",
+        opts: ["Karena isinya sangat sensitif dan dapat berdampak besar jika bocor", "Karena ukuran kertasnya selalu lebih besar", "Karena tidak memiliki pengirim yang jelas", "Karena selalu dikirim tanpa amplop"],
         ans: 0,
-        exp: "Sampul berlapis berfungsi sebagai pengaman ganda apabila sampul luar sobek selama pengiriman."
-    },
-    {
-        topic: "Prosedur Penanganan Surat Keluar",
-        q: "Dalam pembuatan surat keluar yang memiliki banyak lampiran, petugas perlu mengecek kembali kesesuaian jumlah lampiran sebelum penyampulan pada tahap ....",
-        opts: ["Pemeriksaan akhir sebelum penyampulan", "Penentuan konsep awal", "Pencatatan buku tamu", "Pengarsipan surat masuk"],
-        ans: 0,
-        exp: "Pengecekan lampiran sebelum amplop direkatkan mencegah terjadinya komplain kekurangan berkas dari penerima."
+        exp: "Tingkat risiko kebocoran informasi yang tinggi menuntut pengamanan yang lebih ketat."
     },
     {
         topic: "Prosedur Penanganan Surat Masuk",
-        q: "Perbedaan mendasar antara Buku Agenda Berpasangan dengan Buku Agenda Kembar adalah ....",
-        opts: ["Agenda berpasangan menggunakan 1 buku (halaman kiri surat masuk, kanan surat keluar), sedangkan agenda kembar menggunakan 2 buku terpisah", "Agenda berpasangan hanya untuk surat rahasia, agenda kembar untuk surat biasa", "Agenda berpasangan tidak memakai nomor urut, agenda kembar memakai nomor urut", "Keduanya memiliki bentuk dan fungsi yang sama persis tanpa perbedaan"],
+        q: "Pada tahap penerimaan surat masuk, hal pertama yang dicek oleh petugas penerima adalah ....",
+        opts: ["Kesesuaian alamat tujuan dengan instansi penerima", "Warna tinta pada tanda tangan pimpinan", "Jumlah halaman arsip tahun lalu", "Jadwal cuti pegawai"],
         ans: 0,
-        exp: "Buku Agenda Berpasangan membagi halaman kiri-kanan dalam satu buku, sedangkan Agenda Kembar memisahkan buku agenda masuk dan buku agenda keluar."
+        exp: "Petugas memastikan surat memang ditujukan kepada instansi yang bersangkutan sebelum diproses lebih lanjut."
+    },
+    {
+        topic: "Prosedur Penanganan Surat Keluar",
+        q: "Pada amplop surat keluar, bagian yang mencantumkan identitas pengirim berguna untuk ....",
+        opts: ["Menunjukkan asal surat dan memudahkan pengembalian jika surat gagal terkirim", "Menggantikan isi surat", "Menentukan jumlah halaman surat", "Menghapus nomor surat"],
+        ans: 0,
+        exp: "Identitas pengirim pada amplop penting sebagai asal pengiriman dan alamat retur bila tidak sampai."
+    },
+    {
+        topic: "Prosedur Penanganan Surat Masuk",
+        q: "Peran disposisi pimpinan pada surat masuk adalah ....",
+        opts: ["Memberikan petunjuk tindakan lanjut yang harus dilakukan oleh unit/pegawai terkait", "Mengganti kop surat pengirim", "Menghapus nomor agenda surat", "Menentukan harga barang dalam surat"],
+        ans: 0,
+        exp: "Disposisi menjadi arahan operasional dari pimpinan atas isi surat yang masuk."
+    },
+    {
+        topic: "Prosedur Penanganan Surat Keluar",
+        q: "Kesalahan yang perlu dihindari saat mengirimkan surat keluar adalah ....",
+        opts: ["Salah menulis alamat tujuan atau lupa menyertakan lampiran yang tertulis di surat", "Mencatat nomor surat pada buku agenda", "Menyimpan lembar pertinggal", "Memeriksa kembali ejaan sebelum dicetak"],
+        ans: 0,
+        exp: "Salah alamat atau kurang lampiran menghambat sampainya informasi secara tepat."
+    },
+    {
+        topic: "Prosedur Penanganan Surat Masuk",
+        q: "Jika sebuah surat masuk bersifat mendesak/segera ditindaklanjuti, petugas sebaiknya ....",
+        opts: ["Mendahulukan pencatatan dan penyampaiannya agar tidak terlambat diproses", "Menyimpannya di tumpukan paling bawah", "Menunggu hingga minggu depan", "Mengabaikan sifat pentingnya"],
+        ans: 0,
+        exp: "Surat yang mendesak perlu diprioritaskan agar tindak lanjutnya tidak melewati batas waktu."
+    },
+    {
+        topic: "Prosedur Penanganan Surat Keluar",
+        q: "Rangkaian penanganan surat keluar yang tertib membantu organisasi dalam hal ....",
+        opts: ["Menjaga konsistensi komunikasi resmi dan akuntabilitas dokumen keluar", "Mengurangi ketelitian penulisan", "Menghindari pencatatan arsip", "Menyulitkan pelacakan surat"],
+        ans: 0,
+        exp: "Pencatatan dan prosedur yang jelas membuat setiap surat keluar dapat dipertanggungjawabkan."
     },
 
-    // === SESI 4: KOMUNIKASI DI TEMPAT KERJA & EVALUASI KOMPREHENSIF (76 - 100) ===
+    // ================= SESI 4 (SOAL 76 - 100): KOMUNIKASI DI TEMPAT KERJA & EVALUASI =================
     {
         topic: "Klasifikasi Komunikasi Administrasi",
-        q: "Kepala Divisi Keuangan memberikan instruksi penyusunan laporan anggaran triwulan kepada seluruh staf akuntansi melalui rapat pagi. Berdasarkan arah alirannya, komunikasi tersebut termasuk ....",
-        opts: ["Komunikasi vertikal ke bawah (Downward communication)", "Komunikasi vertikal ke atas (Upward communication)", "Komunikasi horizontal", "Komunikasi eksternal"],
+        q: "Pimpinan memberikan pengarahan tugas harian kepada staf administrasi di ruang kerja. Berdasarkan arah komunikasi, skenario ini termasuk komunikasi ....",
+        opts: ["Vertikal (atasan ke bawahan)", "Horizontal", "Diagonal", "Satu arah tanpa penerima"],
         ans: 0,
-        exp: "Komunikasi dari pimpinan kepada bawahan (instruksi, kebijakan, pengarahan) disebut komunikasi vertikal ke bawah."
+        exp: "Arahan dari atasan kepada bawahan merupakan bentuk komunikasi vertikal."
     },
     {
         topic: "Klasifikasi Komunikasi Administrasi",
-        q: "Staf administrasi menyampaikan laporan kendala teknis pengarsipan digital serta mengusulkan perbaikan prosedur kepada Manajer Operasional. Skenario ini merupakan contoh ....",
-        opts: ["Komunikasi vertikal ke atas (Upward communication)", "Komunikasi vertikal ke bawah (Downward communication)", "Komunikasi horizontal", "Komunikasi diagonal"],
+        q: "Seorang staf menyampaikan laporan kemajuan pekerjaan dan kendala yang dihadapi kepada atasannya. Komunikasi ini tergolong ....",
+        opts: ["Komunikasi vertikal (bawahan ke atasan)", "Komunikasi horizontal", "Komunikasi massa", "Komunikasi eksternal"],
         ans: 0,
-        exp: "Komunikasi dari bawahan kepada atasan (laporan, keluhan, usulan) disebut komunikasi vertikal ke atas."
+        exp: "Pelaporan dan penyampaian informasi dari bawahan ke atasan termasuk komunikasi vertikal."
     },
     {
         topic: "Klasifikasi Komunikasi Administrasi",
-        q: "Kepala Bagian Pemasaran berkoordinasi dengan Kepala Bagian Produksi untuk menyelaraskan jadwal peluncuran produk baru. Komunikasi antarpejabat yang setingkat ini disebut ....",
-        opts: ["Komunikasi horizontal", "Komunikasi vertikal ke atas", "Komunikasi vertikal ke bawah", "Komunikasi satu arah"],
+        q: "Dua orang pegawai pada bagian yang setingkat berdiskusi untuk menyamakan jadwal kegiatan kantor. Jenis komunikasi tersebut adalah ....",
+        opts: ["Komunikasi horizontal", "Komunikasi vertikal ke bawah", "Komunikasi vertikal ke atas", "Komunikasi searah"],
         ans: 0,
-        exp: "Komunikasi horizontal terjadi antarpegawai atau unit kerja yang memiliki kedudukan/jabatan sejajar."
+        exp: "Komunikasi horizontal berlangsung antarpegawai atau bagian yang memiliki kedudukan sejajar."
     },
     {
         topic: "Klasifikasi Komunikasi Administrasi",
-        q: "Seorang staf IT berkomunikasi langsung dengan Manajer Pemasaran (berbeda divisi dan berbeda jenjang jabatan) untuk membantu pengaturan sistem presentasi klien. Jenis komunikasi ini adalah ....",
-        opts: ["Komunikasi diagonal", "Komunikasi horizontal", "Komunikasi vertikal murni", "Komunikasi massa"],
+        q: "Seorang pegawai dari divisi tertentu berkomunikasi dengan manajer dari divisi lain yang berbeda tingkat jabatannya untuk koordinasi pekerjaan. Jenis komunikasi ini adalah ....",
+        opts: ["Komunikasi diagonal", "Komunikasi horizontal", "Komunikasi tertutup", "Komunikasi pasif"],
         ans: 0,
-        exp: "Komunikasi diagonal terjadi lintas unit kerja dan lintas tingkatan jabatan secara bersamaan."
+        exp: "Komunikasi diagonal terjadi antarbagian yang berbeda serta berbeda jenjang jabatan."
     },
     {
         topic: "Teknik Komunikasi Nonverbal",
-        q: "Ketika sedang melayani tamu atau rekan kerja yang berbicara, seorang petugas administrasi menjaga kontak mata yang wajar, menganggukkan kepala sesekali, dan tidak bermain ponsel. Sikap tersebut menunjukkan penerapan ....",
-        opts: ["Komunikasi nonverbal yang positif dan perhatian", "Komunikasi tertulis yang efektif", "Komunikasi satu arah yang pasif", "Hambatan komunikasi semantik"],
+        q: "Unsur berikut yang termasuk komunikasi nonverbal saat berbicara langsung di tempat kerja adalah ....",
+        opts: ["Kontak mata, ekspresi wajah, postur tubuh, dan intonasi suara", "Surat resmi dan memo dinas", "Laporan bulanan tertulis", "Daftar hadir kertas"],
         ans: 0,
-        exp: "Kontak mata dan anggukan kepala adalah bentuk komunikasi nonverbal (bahasa tubuh) yang menunjukkan empati dan perhatian penuh."
+        exp: "Komunikasi nonverbal meliputi isyarat tubuh, ekspresi wajah, kontak mata, dan nada/intonasi suara."
     },
     {
         topic: "Teknik Komunikasi Nonverbal",
-        q: "Manakah yang termasuk unsur komunikasi nonverbal dalam interaksi langsung di tempat kerja?",
-        opts: ["Ekspresi wajah, postur tubuh, kontak mata, intonasi suara, dan kerapian penampilan", "Isi surat edaran, memo dinas, dan laporan keuangan", "Pidato sambutan pimpinan dan presentasi lisan", "Pesan teks melalui aplikasi percakapan kantor"],
+        q: "Ketika lawan bicara sedang menjelaskan suatu hal di kantor, sikap nonverbal yang menunjukkan perhatian dan penghargaan adalah ....",
+        opts: ["Menjaga kontak mata yang wajar, mengangguk sesuai konteks, dan tidak memalingkan perhatian secara acuh", "Membuang muka dan memainkan ponsel terus-menerus", "Berlipat tangan dengan wajah cemberut", "Membelakangi lawan bicara"],
         ans: 0,
-        exp: "Komunikasi nonverbal mencakup seluruh isyarat non-kata seperti gestur, ekspresi wajah, postur, kontak mata, dan paralinguistik (intonasi)."
+        exp: "Kontak mata yang wajar dan sikap terbuka menunjukkan bahwa pembicaraan diperhatikan dengan baik."
     },
     {
         topic: "Bentuk Komunikasi Langsung",
-        q: "Kegiatan komunikasi langsung secara tatap muka di tempat kerja yang melibatkan beberapa orang untuk membahas pemecahan masalah dan mengambil keputusan bersama disebut ....",
-        opts: ["Rapat / Pertemuan (Meeting)", "Korespondensi niaga", "Pengarsipan dokumen", "Disposisi surat"],
+        q: "Contoh bentuk komunikasi langsung di lingkungan kerja adalah ....",
+        opts: ["Percakapan tatap muka, rapat, dan diskusi langsung", "Mengirim surat pos dan mengarsipkan berkas", "Menyimpan dokumen di map", "Mencatat nomor surat di buku agenda"],
         ans: 0,
-        exp: "Rapat merupakan bentuk komunikasi langsung berkelompok untuk berdiskusi dan mengambil keputusan."
-    },
-    {
-        topic: "Bentuk Komunikasi Langsung",
-        q: "Komunikasi langsung jarak jauh yang memungkinkan dua pihak atau lebih saling berbicara dan bertatap muka secara real-time melalui bantuan internet disebut ....",
-        opts: ["Konferensi video (Video conference)", "Surat pos kilat", "Teleks", "Papan pengumuman"],
-        ans: 0,
-        exp: "Video conference merupakan bentuk komunikasi langsung tatap muka virtual secara real-time."
+        exp: "Komunikasi langsung terjadi melalui interaksi tatap muka/lisan secara langsung seperti percakapan dan rapat."
     },
     {
         topic: "Etika Menangani Tamu Kantor",
-        q: "Seorang tamu datang ke kantor tanpa membuat janji terlebih dahulu untuk menemui pimpinan yang sedang rapat penting. Sikap dan komunikasi langsung yang paling etis dilakukan resepsionis adalah ....",
-        opts: ["Menyambut dengan ramah (5S), menjelaskan kondisi pimpinan secara sopan, menawarkan menunggu atau menjadwalkan ulang", "Menyuruh tamu pulang dengan ketus karena tidak membuat janji sebelumnya", "Membiarkan tamu masuk langsung ke ruang rapat pimpinan", "Mengabaikan tamu dan tetap fokus mengetik di komputer"],
+        q: "Seorang tamu datang ke kantor untuk menemui pimpinan. Etika komunikasi langsung yang tepat dilakukan petugas penerima tamu adalah ....",
+        opts: ["Menyambut dengan ramah dan sopan, menanyakan keperluan dengan jelas, serta mengarahkan sesuai prosedur", "Menjawab dengan nada ketus dan acuh tak acuh", "Membiarkan tamu menunggu tanpa informasi yang jelas", "Menyuruh tamu masuk sendiri tanpa izin"],
         ans: 0,
-        exp: "Etika melayani tamu menuntut keramahan (5S), penjelasan sopan tanpa membocorkan rahasia rapat, serta menawarkan solusi alternatif."
+        exp: "Melayani tamu dengan ramah, jelas, dan sopan mencerminkan etika pelayanan kantor yang profesional."
     },
     {
         topic: "Etika Menangani Tamu Kantor",
-        q: "Saat menerima tamu di meja resepsionis, etika posisi tubuh yang benar ketika tamu mendekat adalah ....",
-        opts: ["Berdiri tegak sambil tersenyum dan mengucapkan salam sapaan", "Tetap duduk bersandar sambil menyilangkan kaki", "Menunduk melihat layar ponsel hingga tamu menyapa lebih dulu", "Menunjuk kursi tunggu menggunakan jari telunjuk tanpa berbicara"],
+        q: "Jika pejabat yang ingin ditemui tamu sedang berhalangan hadir, cara berkomunikasi yang paling tepat adalah ....",
+        opts: ["Menyampaikan informasi dengan sopan, jelas, dan menawarkan alternatif (seperti penjadwalan ulang atau pesan titipan)", "Menutup pintu dan tidak memberi penjelasan", "Berbicara dengan nada tinggi kepada tamu", "Memberikan informasi pribadi pejabat secara berlebihan"],
         ans: 0,
-        exp: "Berdiri saat menyambut tamu merupakan bentuk penghormatan dan profesionalisme layanan kantor."
+        exp: "Penjelasan yang santun dan tawaran solusi membantu tamu tetap merasa dihargai."
     },
     {
         topic: "Teknik Komunikasi dalam Situasi Konflik",
-        q: "Seorang klien datang dengan nada suara tinggi karena merasa berkas pengajuannya terlambat diproses. Langkah pertama yang paling tepat dalam menerapkan teknik komunikasi langsung pada situasi konflik adalah ....",
-        opts: ["Mendengarkan keluhan klien secara aktif tanpa memotong pembicaraan dan tetap tenang", "Membalas dengan nada tinggi agar klien tahu bahwa kesalahan ada di pihaknya", "Langsung menyalahkan bagian lain di depan klien tersebut", "Meninggalkan klien di ruang tunggu tanpa penjelasan"],
+        q: "Saat menghadapi rekan kerja atau pihak lain yang sedang emosi atau menyampaikan keluhan dalam situasi konflik, langkah awal yang tepat adalah ....",
+        opts: ["Tetap tenang, mendengarkan secara aktif tanpa memotong pembicaraan, lalu merespons secara objektif", "Ikut terpancing emosi dan membalas dengan bentakan", "Menyalahkan orang lain sebelum memahami masalahnya", "Mengabaikan keluhan tersebut"],
         ans: 0,
-        exp: "Active listening dan pengendalian emosi meredakan ketegangan klien sebelum masuk ke tahap pencarian solusi."
+        exp: "Ketenangan dan mendengarkan aktif membantu meredakan ketegangan sebelum mencari jalan keluar."
     },
     {
         topic: "Etika dan Teknik Komunikasi Langsung",
-        q: "Dalam situasi kantor yang menantang, seperti menyampaikan berita penundaan pembayaran kepada vendor secara langsung, teknik komunikasi yang tepat adalah ....",
-        opts: ["Menyampaikan alasan secara jujur, empatik, sopan, dan memberikan kepastian jadwal pengganti", "Menghindari pertemuan dan mematikan telepon kantor", "Memberikan janji palsu agar vendor cepat pergi", "Berbicara berputar-putar tanpa menyebutkan kapan pembayaran dilakukan"],
+        q: "Dalam situasi kantor yang menantang, misalnya menyampaikan perubahan jadwal atau kendala pekerjaan kepada tim, teknik komunikasi yang efektif adalah ....",
+        opts: ["Menyampaikan informasi secara jujur, jelas, tenang, dan fokus pada solusi", "Menyembunyikan fakta hingga menimbulkan masalah lebih besar", "Menyampaikan dengan nada menyalahkan", "Memberikan informasi yang simpang siur"],
         ans: 0,
-        exp: "Komunikasi asertif yang jujur, empatik, dan solutif menjaga kepercayaan mitra bisnis dalam situasi sulit."
+        exp: "Komunikasi yang jujur, jelas, dan berorientasi solusi membantu tim menghadapi situasi menantang."
     },
     {
         topic: "Sikap Komunikasi Efektif",
-        q: "Kemampuan untuk memahami perasaan dan sudut pandang lawan bicara saat berkomunikasi langsung di tempat kerja disebut ....",
-        opts: ["Empati", "Apatis", "Egosentris", "Arogansi"],
+        q: "Sikap mendengarkan aktif (active listening) dalam komunikasi langsung ditandai dengan ....",
+        opts: ["Memusatkan perhatian pada pesan pembicara, memahami maksudnya, dan memberi tanggapan yang relevan", "Memotong pembicaraan sebelum kalimat selesai", "Memikirkan hal lain saat orang berbicara", "Menjawab asal-asalan tanpa menyimak"],
         ans: 0,
-        exp: "Empati adalah kemampuan merasakan dan memahami kondisi orang lain sehingga komunikasi berjalan harmonis."
+        exp: "Mendengarkan aktif berarti menyimak sungguh-sungguh, memahami inti pesan, dan merespons dengan tepat."
     },
     {
         topic: "Etika Komunikasi di Lingkungan Kerja",
-        q: "Ketika dua rekan kerja berbeda pendapat dalam sebuah diskusi tim, etika komunikasi langsung yang sebaiknya diterapkan agar tidak memicu perpecahan adalah ....",
-        opts: ["Fokus mengkritisi ide atau solusi masalah, bukan menyerang pribadi rekan kerja", "Menyela pembicaraan rekan sebelum selesai menjelaskan idenya", "Memaksakan pendapat sendiri karena merasa paling senior", "Membicarakan keburukan rekan tersebut di belakang layar"],
+        q: "Ketika terjadi perbedaan pendapat saat diskusi kerja, sikap komunikasi langsung yang paling tepat adalah ....",
+        opts: ["Menghargai pendapat orang lain dan membahas pokok masalah secara objektif", "Menyerang pribadi lawan bicara", "Memaksakan kehendak tanpa alasan yang jelas", "Meninggalkan forum secara tidak sopan"],
         ans: 0,
-        exp: "Komunikasi profesional berfokus pada substansi masalah (objektif) dan menghargai setiap pendapat anggota tim."
+        exp: "Perbedaan pendapat dikelola secara sehat dengan menghargai pandangan lain dan berfokus pada solusi."
     },
     {
-        topic: "Teknik Komunikasi Efektif",
-        q: "Untuk memastikan tidak terjadi kesalahpahaman terhadap instruksi lisan yang panjang dari pimpinan, teknik komunikasi langsung yang sebaiknya dilakukan bawahan adalah ....",
-        opts: ["Mencatat poin-poin penting dan mengonfirmasi ulang (paraphrasing) pemahaman kepada pimpinan", "Mengangguk saja meskipun sebenarnya belum paham maksudnya", "Langsung menebak-nebak sendiri langkah kerjanya", "Menanyakan maksud pimpinan kepada petugas keamanan"],
+        topic: "Teknik Komunikasi Nonverbal",
+        q: "Mengapa kesesuaian antara kata-kata yang diucapkan dan bahasa tubuh/intonasi sangat penting dalam komunikasi langsung?",
+        opts: ["Agar pesan tidak menimbulkan keraguan atau kesan bertolak belakang", "Agar pembicaraan menjadi lebih lama", "Agar lawan bicara tidak perlu mendengarkan", "Agar kata-kata tidak perlu bermakna"],
         ans: 0,
-        exp: "Mengulang inti instruksi dengan kalimat sendiri (konfirmasi/paraphrasing) memastikan pesan diterima 100% akurat."
+        exp: "Keselarasan verbal dan nonverbal membuat pesan lebih meyakinkan dan mudah dipahami."
     },
     {
-        topic: "Evaluasi - Fungsi Surat",
-        q: "Sebuah perusahaan swasta memenangkan tender proyek pemerintah berkat surat penawaran yang disusun sangat rapi, argumentatif, dan jelas rincian biayanya. Fungsi surat yang menonjol dalam kasus ini adalah ....",
-        opts: ["Duta organisasi dan alat komunikasi bisnis yang efektif", "Bukti historis masa lalu", "Surat rahasia negara", "Kartu kendali intern"],
+        topic: "Evaluasi - Fungsi & Peran Surat",
+        q: "Sebuah instansi mengirim surat pemberitahuan resmi kepada mitra kerja mengenai perubahan alamat kantor. Hal ini menunjukkan surat sebagai ....",
+        opts: ["Sarana komunikasi tertulis resmi dan pemberi informasi yang jelas", "Bukti transaksi pembayaran tunai", "Lembar disposisi internal", "Surat rahasia negara"],
         ans: 0,
-        exp: "Surat penawaran yang berkualitas mewakili citra profesional perusahaan sekaligus meyakinkan mitra kerja."
+        exp: "Surat pemberitahuan menyampaikan informasi resmi perubahan data kepada pihak terkait secara tertulis."
+    },
+    {
+        topic: "Evaluasi - Jenis Surat Berdasarkan Sifatnya",
+        q: "Jika sebuah surat berisi informasi umum mengenai kegiatan seminar terbuka, klasifikasi sifat surat tersebut adalah ....",
+        opts: ["Biasa", "Sangat rahasia", "Rahasia", "Sangat terbatas"],
+        ans: 0,
+        exp: "Informasi seminar terbuka bersifat umum sehingga termasuk surat biasa."
     },
     {
         topic: "Evaluasi - Bagian Surat",
-        q: "Perhatikan unsur-unsur berikut: (1) Salam pembuka, (2) Kop surat, (3) Nomor surat, (4) Tanggal surat, (5) Alamat tujuan. Urutan letak bagian surat resmi dari atas ke bawah yang tepat adalah ....",
-        opts: ["(2) - (4) - (3) - (5) - (1)", "(2) - (1) - (3) - (4) - (5)", "(4) - (2) - (3) - (1) - (5)", "(2) - (3) - (5) - (4) - (1)"],
+        q: "Bagian surat yang berisi tempat/tanggal pembuatan surat, nomor, lampiran, dan perihal pada umumnya berada di bagian ....",
+        opts: ["Awal surat (setelah kepala surat)", "Paling akhir setelah tembusan", "Di tengah kalimat isi surat", "Di bagian luar amplop saja"],
         ans: 0,
-        exp: "Urutan standar surat resmi dari atas: Kop surat (2), Tanggal surat (4), Nomor surat (3), Alamat tujuan (5), lalu Salam pembuka (1)."
-    },
-    {
-        topic: "Evaluasi - Prosedur Surat Masuk",
-        q: "Mengapa surat masuk yang bersifat pribadi (ditujukan kepada nama pegawai secara personal dengan keterangan 'Pribadi') tidak boleh dibuka oleh petugas tata usaha?",
-        opts: ["Menghormati privasi penerima karena isinya belum tentu berkaitan dengan urusan dinas kantor", "Karena amplop surat pribadi sulit dibuka", "Karena surat pribadi tidak pernah penting", "Agar petugas tata usaha tidak perlu mencatatnya di buku ekspedisi"],
-        ans: 0,
-        exp: "Menjaga kerahasiaan surat pribadi merupakan kode etik administrasi perkantoran."
+        exp: "Bagian-bagian administratif tersebut berada di bagian awal surat setelah kop surat."
     },
     {
         topic: "Evaluasi - Kaidah Penulisan Surat",
-        q: "Manakah kalimat berikut yang memenuhi kaidah keefektifan bahasa surat bisnis?",
-        opts: ["Kami mengundang Bapak untuk menghadiri rapat evaluasi pada Senin, 12 Oktober 2026 pukul 09.00 WIB.", "Dengan ini kami bermaksud ingin mengundang kehadiran Bapak supaya dapat hadir di rapat evaluasi nanti.", "Besar harapan kami kiranya Bapak sudi meluangkan waktu yang berharga untuk datang rapat.", "Kami mengundang Bapak agar supaya bisa datang pada acara rapat evaluasi hari Senin."],
+        q: "Manakah pernyataan yang paling tepat mengenai kaidah penulisan surat resmi?",
+        opts: ["Menggunakan ejaan dan bahasa baku, format rapi, serta informasi yang jelas dan lengkap", "Menggunakan bahasa tidak baku agar terkesan santai", "Menghilangkan bagian tujuan dan pengirim", "Menulis dengan huruf berantakan"],
         ans: 0,
-        exp: "Kalimat pertama ringkas, langsung pada pokok pesan, tidak pleonastis (tidak memakai 'agar supaya' atau 'bermaksud ingin')."
+        exp: "Surat resmi harus mengikuti kaidah bahasa baku, format yang tertib, dan isi yang jelas."
+    },
+    {
+        topic: "Evaluasi - Prosedur Surat Masuk",
+        q: "Urutan yang tepat setelah petugas membuka amplop surat masuk dinas biasa adalah ....",
+        opts: ["Mencatat surat dan mengarahkannya/mendisposisikannya untuk ditindaklanjuti", "Mengirimnya kembali ke pengirim", "Menghancurkan isi surat", "Menghapus tanggal pada surat"],
+        ans: 0,
+        exp: "Setelah dibuka dan diperiksa kelengkapannya, surat dicatat dan diarahkan/didisposisi untuk ditindaklanjuti."
+    },
+    {
+        topic: "Evaluasi - Prosedur Surat Keluar",
+        q: "Sebelum surat keluar dikirimkan kepada pihak penerima, tahapan penting yang harus dilalui adalah ....",
+        opts: ["Penyusunan konsep, pemeriksaan/pengesahan, pencatatan, dan penyampulan", "Pengiriman langsung tanpa persetujuan maupun pencatatan", "Penyimpanan saja tanpa dikirim", "Menghapus nomor surat"],
+        ans: 0,
+        exp: "Surat keluar harus melalui penyusunan, pengesahan, pencatatan, dan penyampulan sebelum dikirim."
+    },
+    {
+        topic: "Evaluasi - Penanganan Surat Rahasia",
+        q: "Tindakan yang keliru dalam menangani surat rahasia di kantor adalah ....",
+        opts: ["Membuka dan menyebarluaskan isinya kepada pihak yang tidak berkepentingan", "Menjaga kerahasiaan isi surat", "Meneruskan surat sesuai kewenangan", "Menyimpan dokumen rahasia secara aman"],
+        ans: 0,
+        exp: "Membuka dan menyebarluaskan isi surat rahasia kepada pihak tidak berwenang melanggar kerahasiaan."
     },
     {
         topic: "Evaluasi - Komunikasi Tempat Kerja",
-        q: "Dalam menerima panggilan telepon masuk di kantor, etika komunikasi langsung yang benar saat mengangkat gagang telepon adalah ....",
-        opts: ["Mengucapkan salam, menyebutkan nama instansi/divisi dan nama diri, lalu menanyakan keperluan penelepon", "Langsung bertanya 'Halo, ini siapa dan mau bicara sama siapa?'", "Menunggu hingga telepon berdering lebih dari 10 kali baru diangkat", "Berbicara sambil makan atau mengobrol dengan teman di samping meja"],
+        q: "Dalam komunikasi di tempat kerja, kejelasan pesan sangat penting karena ....",
+        opts: ["Mengurangi risiko salah paham dan kesalahan pelaksanaan tugas", "Membuat pekerjaan menjadi lebih rumit", "Menghindari kerja sama tim", "Menghilangkan tanggung jawab"],
         ans: 0,
-        exp: "Standar telepon kantor adalah menyapa dengan ramah, menyebutkan identitas kantor/diri, dan menawarkan bantuan."
+        exp: "Pesan yang jelas meminimalkan salah tafsir sehingga tugas dapat dikerjakan tepat sasaran."
     },
     {
-        topic: "Evaluasi - Penanganan Surat Keluar",
-        q: "Apa risiko yang dapat terjadi jika surat keluar dikirimkan tanpa dicatat terlebih dahulu ke dalam Buku Agenda Surat Keluar dan tanpa menyimpan arsip pertinggal?",
-        opts: ["Instansi tidak memiliki bukti sah pengiriman dan kesulitan melacak jika terjadi sengketa dengan penerima", "Surat tidak akan bisa dibaca oleh pihak penerima", "Amplop surat akan mudah rusak di perjalanan", "Stempel dinas akan otomatis luntur"],
+        topic: "Evaluasi - Komunikasi Langsung",
+        q: "Ketika menjelaskan prosedur kerja secara langsung kepada rekan baru, cara terbaik agar mudah dipahami adalah ....",
+        opts: ["Berbicara runtut, menggunakan istilah yang jelas, memberi contoh, dan memastikan ia memahami poin utama", "Berbicara terlalu cepat tanpa jeda dan tanpa memberi kesempatan bertanya", "Menggunakan bahasa yang membingungkan", "Mengabaikan pertanyaan rekan baru"],
         ans: 0,
-        exp: "Tanpa pencatatan dan arsip pertinggal, perusahaan kehilangan jejak administrasi dan bukti korespondensi."
+        exp: "Penjelasan yang runtut, jelas, dan interaktif membantu lawan bicara memahami prosedur dengan baik."
     },
     {
-        topic: "Evaluasi - Teknik Komunikasi Nonverbal",
-        q: "Ketika menjelaskan prosedur pelayanan kepada tamu yang kurang mengerti, petugas administrasi menggunakan gerakan tangan terbuka yang ramah dan intonasi suara yang lembut serta jelas. Hal ini menunjukkan keselarasan antara ....",
-        opts: ["Komunikasi verbal dan komunikasi nonverbal", "Komunikasi tertulis dan pengarsipan", "Komunikasi vertikal dan surat rahasia", "Disposisi dan ekspedisi surat"],
+        topic: "Evaluasi - Sikap Komunikasi Efektif",
+        q: "Sikap yang paling mendukung terciptanya komunikasi langsung yang sehat dan efektif di lingkungan kerja adalah ....",
+        opts: ["Sopan, terbuka, jujur, menghargai lawan bicara, dan fokus pada solusi", "Mudah tersinggung, defensif, dan suka menyela", "Acuh tak acuh terhadap pesan orang lain", "Selalu menyalahkan pihak lain"],
         ans: 0,
-        exp: "Komunikasi efektif tercapai bila kata-kata (verbal) selaras dengan bahasa tubuh dan nada suara (nonverbal)."
+        exp: "Sikap terbuka, sopan, dan solutif mendorong komunikasi kerja yang efektif dan harmonis."
     },
     {
-        topic: "Evaluasi - Klasifikasi Surat",
-        q: "Surat Keputusan (SK) pengangkatan karyawan tetap memiliki daya ikat hukum bagi perusahaan dan karyawan yang bersangkutan. Hal ini menegaskan fungsi surat sebagai ....",
-        opts: ["Bukti tertulis autentik dan pedoman kepegawaian", "Surat niaga penawaran jasa", "Kartu ucapan terima kasih", "Surat edaran tidak resmi"],
+        topic: "Evaluasi - Kisi-Kisi Keseluruhan",
+        q: "Penguasaan pengelolaan surat (hakikat, fungsi, jenis, bagian, kaidah, dan prosedur penanganan) serta komunikasi langsung di tempat kerja sangat dibutuhkan siswa jurusan MPLB karena ....",
+        opts: ["Merupakan kompetensi dasar administrasi perkantoran dalam mendukung kelancaran kerja organisasi", "Hanya digunakan saat ujian sekolah saja", "Tidak berkaitan dengan pekerjaan kantor", "Hanya berlaku untuk satu jenis surat saja"],
         ans: 0,
-        exp: "Surat Keputusan merupakan produk hukum administrasi yang sah dan mengikat."
-    },
-    {
-        topic: "Evaluasi - Etika Komunikasi Langsung",
-        q: "Sikap 'Asertif' dalam komunikasi langsung di tempat kerja sangat dianjurkan bagi tenaga administrasi perkantoran karena berarti ....",
-        opts: ["Mampu menyampaikan pendapat atau penolakan secara tegas, jujur, namun tetap santun dan menghargai orang lain", "Selalu mengiyakan semua permintaan meskipun melanggar aturan kantor", "Berbicara keras dan mendominasi setiap percakapan di kantor", "Memilih diam saja ketika melihat kesalahan prosedur kerja"],
-        ans: 0,
-        exp: "Komunikasi asertif berada di tengah-tengah antara pasif dan agresif: tegas pada prinsip namun tetap sopan."
-    },
-    {
-        topic: "Evaluasi - Keseluruhan Materi",
-        q: "Keterkaitan erat antara pengelolaan surat yang tertib dan komunikasi langsung yang efektif di tempat kerja akan berdampak langsung pada ....",
-        opts: ["Kelancaran operasional organisasi, citra profesional perusahaan, dan ketepatan pengambilan keputusan pimpinan", "Bertambahnya tumpukan kertas yang tidak terpakai di gudang", "Berkurangnya koordinasi antarbagian dalam perusahaan", "Meningkatnya jumlah surat pengaduan dari pelanggan"],
-        ans: 0,
-        exp: "Tata persuratan dan komunikasi tempat kerja merupakan urat nadi administrasi perkantoran yang mendukung kinerja seluruh organisasi."
+        exp: "Pengelolaan persuratan dan komunikasi tempat kerja merupakan kompetensi inti administrasi perkantoran."
     }
 ];
 
-// STATE APLIKASI
 let currentSessionIndex = 0;
 let sessionQuestions = [];
 let currentQIndex = 0;
-let userAnswers = []; // menyimpan indeks opsi yang dipilih user (atau null)
+let userAnswers = [];
 
-// FUNGSI UI HOME
 function switchHomeTab(tabName, btnEl) {
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
     btnEl.classList.add('active');
@@ -1542,13 +1517,11 @@ function toggleAccordion(btn) {
     item.classList.toggle('open');
 }
 
-// MULAI SESI
 function startSession(sessionIdx) {
     currentSessionIndex = sessionIdx;
     const start = sessionIdx * 25;
     const end = start + 25;
 
-    // Ambil 25 soal sesuai sesi & acak urutan opsi jawaban
     sessionQuestions = questionBank.slice(start, end).map(item => {
         const correctText = item.opts[item.ans];
         const shuffledOpts = [...item.opts].sort(() => Math.random() - 0.5);
@@ -1573,7 +1546,6 @@ function startSession(sessionIdx) {
     renderQuestion();
 }
 
-// RENDER PERTANYAAN
 function renderQuestion() {
     const qObj = sessionQuestions[currentQIndex];
     const selectedOpt = userAnswers[currentQIndex];
@@ -1606,33 +1578,26 @@ function renderQuestion() {
         optContainer.appendChild(btn);
     });
 
-    // Feedback Box
     const fbBox = document.getElementById('feedback-box');
     if (selectedOpt !== null) {
         const isCorrect = selectedOpt === qObj.ans;
         fbBox.style.display = 'block';
         fbBox.className = `feedback-box ${isCorrect ? 'correct' : 'wrong'}`;
         document.getElementById('feedback-title').textContent = isCorrect
-            ? '✔ Jawaban Benar!'
-            : `✖ Kurang Tepat! Jawaban benar: ${letters[qObj.ans]}`;
+            ? 'Jawaban Benar'
+            : `Jawaban Belum Tepat — Kunci: ${letters[qObj.ans]}`;
         document.getElementById('feedback-exp').textContent = qObj.exp;
     } else {
         fbBox.style.display = 'none';
     }
 
-    // Tombol Back & Next
     document.getElementById('btn-prev').disabled = (currentQIndex === 0);
     const btnNext = document.getElementById('btn-next');
-    if (currentQIndex === 24) {
-        btnNext.textContent = 'Selesai & Lihat Nilai ✔';
-    } else {
-        btnNext.textContent = 'Selanjutnya →';
-    }
+    btnNext.textContent = (currentQIndex === 24) ? 'Selesai & Lihat Nilai' : 'Selanjutnya →';
 
     updatePaletteActive();
 }
 
-// SAAT USER MEMILIH JAWABAN (INSTANT FEEDBACK)
 function handleSelectOption(chosenIdx) {
     if (userAnswers[currentQIndex] !== null) return;
     userAnswers[currentQIndex] = chosenIdx;
@@ -1640,7 +1605,6 @@ function handleSelectOption(chosenIdx) {
     renderPalette();
 }
 
-// NAVIGASI BACK & NEXT
 function prevQuestion() {
     if (currentQIndex > 0) {
         currentQIndex--;
@@ -1653,17 +1617,15 @@ function nextQuestion() {
         currentQIndex++;
         renderQuestion();
     } else {
-        // Cek apakah masih ada soal yang belum dijawab
         const unanswered = userAnswers.filter(a => a === null).length;
         if (unanswered > 0) {
-            const confirmFinish = confirm(`Masih ada ${unanswered} soal yang belum dijawab. Tetap selesaikan sesi sekarang?`);
-            if (!confirmFinish) return;
+            const ok = confirm(`Masih ada ${unanswered} soal yang belum dijawab. Tetap selesaikan sesi?`);
+            if (!ok) return;
         }
         showResult();
     }
 }
 
-// PALET NOMOR SOAL
 function renderPalette() {
     const pal = document.getElementById('palette-grid');
     pal.innerHTML = '';
@@ -1695,7 +1657,6 @@ function updatePaletteActive() {
     });
 }
 
-// TAMPILKAN HASIL
 function showResult() {
     let correctCount = 0;
     sessionQuestions.forEach((qObj, idx) => {
@@ -1704,41 +1665,38 @@ function showResult() {
     const wrongCount = 25 - correctCount;
     const score = Math.round((correctCount / 25) * 100);
 
-    const studentName = document.getElementById('student-name').value.trim() || 'Siswa XI MPLB';
+    const studentName = document.getElementById('student-name').value.trim() || 'Siswa XI MP1';
     const sessionRanges = ['Soal 1–25', 'Soal 26–50', 'Soal 51–75', 'Soal 76–100'];
 
     document.getElementById('quiz-screen').classList.add('hidden');
     document.getElementById('result-screen').classList.remove('hidden');
 
     document.getElementById('res-session-label').textContent = `Sesi ${currentSessionIndex + 1} (${sessionRanges[currentSessionIndex]})`;
-    document.getElementById('res-student-name').textContent = `Peserta: ${studentName}`;
+    document.getElementById('res-student-name').textContent = `Nama/Kelas: ${studentName}`;
     document.getElementById('res-score').textContent = score;
     document.getElementById('res-correct').textContent = correctCount;
     document.getElementById('res-wrong').textContent = wrongCount;
 
     let msg = '';
-    if (score >= 85) msg = 'Luar biasa! Pemahaman materi korespondensi dan komunikasi tempat kerja sangat baik.';
-    else if (score >= 70) msg = 'Bagus! Sudah melampaui kriteria ketuntasan, silakan tinjau kembali beberapa soal yang keliru.';
-    else msg = 'Tetap semangat! Baca kembali ringkasan materi di halaman awal lalu coba ulangi sesi ini.';
+    if (score >= 85) msg = 'Hasil sangat baik. Pemahaman materi sudah matang.';
+    else if (score >= 70) msg = 'Hasil cukup baik. Silakan ulas kembali soal yang masih keliru.';
+    else msg = 'Perlu latihan ulang. Baca ringkasan materi terlebih dahulu lalu coba kembali.';
     document.getElementById('res-message').textContent = msg;
 }
 
-// SHARE KE WHATSAPP
 function shareToWhatsApp() {
-    const studentName = document.getElementById('student-name').value.trim() || 'Siswa XI MPLB';
+    const studentName = document.getElementById('student-name').value.trim() || 'Siswa XI MP1';
     const score = document.getElementById('res-score').textContent;
     const correct = document.getElementById('res-correct').textContent;
     const wrong = document.getElementById('res-wrong').textContent;
     const sessionRanges = ['Soal 1–25', 'Soal 26–50', 'Soal 51–75', 'Soal 76–100'];
 
-    const text = `*LAPORAN HASIL LATIHAN SOAL MPLB (KELAS XI)*\n` +
-                 `Kurikulum Merdeka 2026/2027\n\n` +
-                 `👤 Nama/Kelas: *${studentName}*\n` +
-                 `📚 Sesi: *Sesi ${currentSessionIndex + 1} (${sessionRanges[currentSessionIndex]})*\n` +
-                 `✅ Benar: *${correct} / 25*\n` +
-                 `❌ Salah: *${wrong} / 25*\n` +
-                 `🏆 Nilai Akhir: *${score}*\n\n` +
-                 `_Dikerjakan melalui Aplikasi Latihan Soal MPLB_`;
+    const text = `*HASIL LATIHAN SOAL XI MP1 (KURIKULUM MERDEKA)*\n` +
+                 `Nama/Kelas: *${studentName}*\n` +
+                 `Sesi: *Sesi ${currentSessionIndex + 1} (${sessionRanges[currentSessionIndex]})*\n` +
+                 `Benar: *${correct}/25*\n` +
+                 `Salah: *${wrong}/25*\n` +
+                 `Nilai: *${score}*`;
 
     const waUrl = `https://wa.me/?text=${encodeURIComponent(text)}`;
     window.open(waUrl, '_blank');
