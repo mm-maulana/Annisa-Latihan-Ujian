@@ -3,23 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Latihan Soal XI MP1 - Kurikulum Merdeka</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>Pink Office Quest • Latihan Soal XI MP1</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #1d4ed8;
-            --primary-dark: #1e40af;
-            --primary-light: #eff6ff;
-            --secondary: #0f172a;
-            --accent: #059669;
-            --danger: #dc2626;
-            --bg: #f8fafc;
+            --pink-bg: #fff5f8;
+            --pink-soft: #ffe4ec;
+            --pink-blush: #fbcfe8;
+            --pink-main: #ec4899;
+            --pink-deep: #be185d;
+            --rose-accent: #f43f5e;
+            --peach-pastel: #ffedd5;
+            --lavender-pastel: #f3e8ff;
+            --mint-pastel: #dcfce7;
+            --sky-pastel: #e0f2fe;
+            --ink: #3b1829;
+            --ink-muted: #7c4d64;
             --card: #ffffff;
-            --text: #1e293b;
-            --text-muted: #64748b;
-            --border: #e2e8f0;
-            --radius: 16px;
-            --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+            --border: #fbcfe8;
+            --ok: #10b981;
+            --ok-bg: #ecfdf5;
+            --bad: #f43f5e;
+            --bad-bg: #fff1f2;
+            --radius-lg: 24px;
+            --radius-md: 16px;
+            --shadow-cute: 0 12px 28px -8px rgba(236, 72, 153, 0.16), 0 4px 12px -4px rgba(190, 24, 93, 0.08);
         }
 
         * {
@@ -30,87 +38,152 @@
         }
 
         body {
-            background-color: var(--bg);
-            color: var(--text);
+            background-color: var(--pink-bg);
+            background-image:
+                radial-gradient(circle at 10% 12%, rgba(244, 114, 182, 0.14) 0, transparent 26%),
+                radial-gradient(circle at 90% 18%, rgba(251, 207, 232, 0.45) 0, transparent 30%),
+                radial-gradient(circle at 80% 85%, rgba(249, 168, 212, 0.2) 0, transparent 32%);
+            color: var(--ink);
             line-height: 1.6;
-            padding-bottom: 44px;
+            padding-bottom: 52px;
+            min-height: 100vh;
         }
 
+        h1, h2, .brand-font {
+            font-family: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Header Kantor Lucu Pink */
         header {
-            background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
-            color: white;
-            padding: 28px 20px;
+            background: linear-gradient(135deg, #f472b6 0%, #ec4899 55%, #db2777 100%);
+            color: #fff;
+            padding: 30px 20px 36px;
             text-align: center;
-            box-shadow: 0 4px 14px rgba(29, 78, 216, 0.22);
+            border-bottom-left-radius: 32px;
+            border-bottom-right-radius: 32px;
+            box-shadow: 0 10px 25px rgba(219, 39, 119, 0.22);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before, header::after {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.28;
+            pointer-events: none;
+        }
+
+        header::before {
+            content: "💌 📎 ✨";
+            top: 14px;
+            left: 6%;
+        }
+
+        header::after {
+            content: "☕ 🎀 📌";
+            bottom: 12px;
+            right: 6%;
         }
 
         .badge-top {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.16);
-            padding: 4px 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.24);
+            backdrop-filter: blur(6px);
+            padding: 5px 16px;
             border-radius: 999px;
-            font-size: 0.78rem;
+            font-size: 0.8rem;
             font-weight: 700;
-            letter-spacing: 0.4px;
             margin-bottom: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.45);
         }
 
         header h1 {
-            font-size: 1.5rem;
-            font-weight: 800;
+            font-size: 1.65rem;
+            font-weight: 700;
             margin-bottom: 6px;
+            text-shadow: 0 2px 8px rgba(131, 24, 67, 0.2);
         }
 
         header p {
-            font-size: 0.9rem;
-            opacity: 0.92;
-            max-width: 680px;
+            font-size: 0.92rem;
+            opacity: 0.96;
+            max-width: 660px;
             margin: 0 auto;
         }
 
         .container {
             max-width: 860px;
-            margin: 24px auto;
+            margin: -16px auto 0;
             padding: 0 16px;
+            position: relative;
+            z-index: 2;
         }
 
         .card {
             background: var(--card);
-            border-radius: var(--radius);
-            box-shadow: var(--shadow);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-cute);
             padding: 24px;
             margin-bottom: 20px;
-            border: 1px solid var(--border);
+            border: 2px solid var(--border);
         }
 
+        /* Tabs Variatif */
         .nav-tabs {
-            display: flex;
-            gap: 10px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
             margin-bottom: 20px;
-            background: #e2e8f0;
-            padding: 6px;
-            border-radius: 12px;
+            background: #ffe4ef;
+            padding: 7px;
+            border-radius: 20px;
+            border: 2px solid var(--pink-blush);
         }
 
         .tab-btn {
-            flex: 1;
-            padding: 12px;
+            padding: 12px 14px;
             border: none;
-            border-radius: 8px;
-            font-weight: 700;
-            font-size: 0.9rem;
+            border-radius: 14px;
+            font-weight: 800;
+            font-size: 0.92rem;
             cursor: pointer;
-            transition: all 0.2s;
+            transition: all 0.22s ease;
             background: transparent;
-            color: var(--text-muted);
+            color: var(--ink-muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
         }
 
         .tab-btn.active {
-            background: white;
-            color: var(--primary);
-            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            background: linear-gradient(135deg, #ff7eb3 0%, #ec4899 100%);
+            color: #fff;
+            box-shadow: 0 6px 14px rgba(236, 72, 153, 0.28);
+            transform: translateY(-1px);
         }
 
+        /* Sticky Note Banner */
+        .office-vibe-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 18px;
+        }
+
+        .vibe-chip {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 999px;
+            border: 1.5px dashed #f472b6;
+            background: #fff0f6;
+            color: var(--pink-deep);
+        }
+
+        /* Materi Accordion Berwarna */
         .materi-header {
             display: flex;
             justify-content: space-between;
@@ -121,48 +194,55 @@
         }
 
         .materi-header h2 {
-            font-size: 1.2rem;
-            color: var(--secondary);
+            font-size: 1.25rem;
+            color: var(--pink-deep);
         }
 
         .accordion-item {
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            margin-bottom: 12px;
+            border: 2px solid var(--pink-blush);
+            border-radius: 18px;
+            margin-bottom: 13px;
             overflow: hidden;
+            transition: transform 0.18s ease;
         }
+
+        .accordion-item:nth-child(4n+2) .accordion-title { background: #fff0f6; }
+        .accordion-item:nth-child(4n+3) .accordion-title { background: #fdf4ff; }
+        .accordion-item:nth-child(4n+4) .accordion-title { background: #fff7ed; }
+        .accordion-item:nth-child(4n+5) .accordion-title { background: #f0f9ff; }
 
         .accordion-title {
             width: 100%;
-            background: #f8fafc;
+            background: #fff5f9;
             padding: 15px 18px;
             border: none;
             text-align: left;
-            font-weight: 700;
+            font-weight: 800;
             font-size: 0.96rem;
-            color: var(--secondary);
+            color: var(--ink);
             display: flex;
             justify-content: space-between;
             align-items: center;
             cursor: pointer;
-            transition: background 0.2s;
+            transition: filter 0.2s;
         }
 
         .accordion-title:hover {
-            background: var(--primary-light);
+            filter: brightness(0.97);
         }
 
         .accordion-content {
             padding: 16px 20px;
-            background: white;
+            background: #fff;
             font-size: 0.92rem;
-            color: #334155;
+            color: var(--ink);
             display: none;
-            border-top: 1px solid var(--border);
+            border-top: 1.5px solid var(--pink-blush);
         }
 
         .accordion-item.open .accordion-content {
             display: block;
+            animation: popIn 0.22s ease;
         }
 
         .accordion-content ul {
@@ -175,55 +255,73 @@
         }
 
         .highlight-box {
-            background: var(--primary-light);
-            border-left: 4px solid var(--primary);
-            padding: 10px 14px;
-            border-radius: 6px;
-            margin-top: 10px;
-            font-size: 0.88rem;
+            background: #fff0f7;
+            border-left: 5px solid var(--pink-main);
+            padding: 12px 15px;
+            border-radius: 12px;
+            margin-top: 12px;
+            font-size: 0.89rem;
         }
 
+        /* Kartu Sesi Variatif */
         .session-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 14px;
+            grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+            gap: 15px;
             margin-top: 16px;
         }
 
         .session-card {
-            border: 2px solid var(--border);
-            border-radius: 14px;
-            padding: 18px 16px;
+            border: 2.5px solid var(--pink-blush);
+            border-radius: 20px;
+            padding: 20px 16px;
             text-align: center;
             cursor: pointer;
-            transition: all 0.2s;
-            background: white;
+            transition: all 0.22s ease;
+            position: relative;
         }
 
+        .session-card:nth-child(1) { background: linear-gradient(180deg, #fff5f9 0%, #ffe4ef 100%); }
+        .session-card:nth-child(2) { background: linear-gradient(180deg, #fdf4ff 0%, #fae8ff 100%); }
+        .session-card:nth-child(3) { background: linear-gradient(180deg, #fff7ed 0%, #ffedd5 100%); }
+        .session-card:nth-child(4) { background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 100%); }
+
         .session-card:hover {
-            border-color: var(--primary);
-            transform: translateY(-2px);
-            box-shadow: 0 8px 16px rgba(29, 78, 216, 0.1);
+            transform: translateY(-4px) rotate(-0.6deg);
+            border-color: var(--pink-main);
+            box-shadow: 0 12px 20px rgba(236, 72, 153, 0.18);
+        }
+
+        .session-sticker {
+            font-size: 1.5rem;
+            margin-bottom: 4px;
+            display: block;
         }
 
         .session-num {
-            font-size: 0.78rem;
-            font-weight: 700;
-            color: var(--primary);
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 800;
+            color: #fff;
+            background: var(--pink-main);
+            padding: 2px 10px;
+            border-radius: 999px;
             text-transform: uppercase;
-            margin-bottom: 4px;
+            margin-bottom: 6px;
         }
 
         .session-title {
-            font-size: 1.06rem;
-            font-weight: 800;
-            color: var(--secondary);
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--ink);
             margin-bottom: 4px;
         }
 
         .session-desc {
             font-size: 0.82rem;
-            color: var(--text-muted);
+            color: var(--ink-muted);
+            font-weight: 600;
         }
 
         .student-input-group {
@@ -232,71 +330,86 @@
 
         .student-input-group label {
             display: block;
-            font-weight: 700;
+            font-weight: 800;
             font-size: 0.9rem;
-            margin-bottom: 6px;
+            margin-bottom: 7px;
+            color: var(--pink-deep);
         }
 
         .student-input-group input {
             width: 100%;
-            padding: 12px 14px;
-            border: 1.5px solid var(--border);
-            border-radius: 10px;
+            padding: 13px 16px;
+            border: 2px solid var(--pink-blush);
+            border-radius: 14px;
             font-size: 0.95rem;
             outline: none;
+            background: #fffafd;
+            transition: border-color 0.2s, box-shadow 0.2s;
         }
 
         .student-input-group input:focus {
-            border-color: var(--primary);
+            border-color: var(--pink-main);
+            box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.12);
         }
 
+        /* Quiz Interface */
         .quiz-top-bar {
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
             gap: 10px;
-            margin-bottom: 14px;
+            margin-bottom: 12px;
         }
 
         .topic-tag {
-            background: var(--primary-light);
-            color: var(--primary);
-            font-weight: 700;
+            background: linear-gradient(90deg, #fce7f3 0%, #fbcfe8 100%);
+            color: var(--pink-deep);
+            font-weight: 800;
             font-size: 0.8rem;
-            padding: 5px 12px;
+            padding: 6px 14px;
             border-radius: 999px;
+            border: 1.5px solid #f9a8d4;
         }
 
         .progress-text {
-            font-weight: 700;
+            font-weight: 800;
             font-size: 0.9rem;
-            color: var(--text-muted);
+            color: var(--pink-deep);
+            background: #fff0f6;
+            padding: 4px 12px;
+            border-radius: 999px;
         }
 
         .progress-bar-bg {
             width: 100%;
-            height: 8px;
-            background: #e2e8f0;
+            height: 11px;
+            background: #ffe4ef;
             border-radius: 999px;
             overflow: hidden;
             margin-bottom: 20px;
+            border: 1px solid var(--pink-blush);
         }
 
         .progress-bar-fill {
             height: 100%;
-            background: var(--primary);
+            background: linear-gradient(90deg, #f472b6 0%, #ec4899 100%);
             width: 4%;
-            transition: width 0.3s ease;
+            border-radius: 999px;
+            transition: width 0.32s ease;
         }
 
         .question-text {
-            font-size: 1.06rem;
+            font-size: 1.08rem;
             font-weight: 700;
-            color: var(--secondary);
+            color: var(--ink);
             margin-bottom: 18px;
-            line-height: 1.55;
+            line-height: 1.6;
             white-space: pre-line;
+            background: #fff9fc;
+            padding: 16px 18px;
+            border-radius: 16px;
+            border: 1.5px solid #fce7f3;
         }
 
         .options-list {
@@ -307,23 +420,25 @@
 
         .option-btn {
             display: flex;
-            align-items: flex-start;
-            gap: 12px;
+            align-items: center;
+            gap: 13px;
             width: 100%;
             text-align: left;
             padding: 14px 16px;
-            border: 2px solid var(--border);
-            border-radius: 12px;
-            background: white;
+            border: 2px solid var(--pink-blush);
+            border-radius: 16px;
+            background: #fff;
             cursor: pointer;
             font-size: 0.94rem;
-            color: var(--text);
-            transition: all 0.15s;
+            font-weight: 600;
+            color: var(--ink);
+            transition: all 0.16s ease;
         }
 
         .option-btn:hover:not(:disabled) {
-            border-color: var(--primary);
-            background: var(--primary-light);
+            border-color: var(--pink-main);
+            background: #fff2f8;
+            transform: translateX(4px);
         }
 
         .option-btn:disabled {
@@ -331,89 +446,95 @@
         }
 
         .opt-letter {
-            min-width: 28px;
-            height: 28px;
-            border-radius: 8px;
-            background: #f1f5f9;
-            color: var(--secondary);
-            font-weight: 700;
+            min-width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            background: #ffe4ef;
+            color: var(--pink-deep);
+            font-weight: 800;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 0.85rem;
+            font-size: 0.88rem;
+            border: 1.5px solid #f9a8d4;
         }
 
         .option-btn.correct {
-            border-color: var(--accent);
-            background: #ecfdf5;
+            border-color: var(--ok);
+            background: var(--ok-bg);
             color: #065f46;
         }
 
         .option-btn.correct .opt-letter {
-            background: var(--accent);
-            color: white;
+            background: var(--ok);
+            color: #fff;
+            border-color: var(--ok);
         }
 
         .option-btn.wrong {
-            border-color: var(--danger);
-            background: #fef2f2;
-            color: #991b1b;
+            border-color: var(--bad);
+            background: var(--bad-bg);
+            color: #9f1239;
         }
 
         .option-btn.wrong .opt-letter {
-            background: var(--danger);
-            color: white;
+            background: var(--bad);
+            color: #fff;
+            border-color: var(--bad);
         }
 
+        /* Instant Feedback */
         .feedback-box {
             margin-top: 18px;
-            padding: 16px;
-            border-radius: 12px;
+            padding: 16px 18px;
+            border-radius: 16px;
             display: none;
-            animation: fadeIn 0.25s ease;
+            animation: popIn 0.24s ease;
         }
 
         .feedback-box.correct {
-            background: #ecfdf5;
-            border: 1px solid #a7f3d0;
+            background: var(--ok-bg);
+            border: 2px solid #6ee7b7;
             color: #065f46;
         }
 
         .feedback-box.wrong {
-            background: #fef2f2;
-            border: 1px solid #fecaca;
-            color: #991b1b;
+            background: var(--bad-bg);
+            border: 2px solid #fda4af;
+            color: #9f1239;
         }
 
         .feedback-title {
-            font-weight: 800;
-            font-size: 0.96rem;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: 1.02rem;
             margin-bottom: 4px;
         }
 
         .feedback-exp {
             font-size: 0.9rem;
-            line-height: 1.5;
+            line-height: 1.55;
         }
 
+        /* Controls */
         .quiz-controls {
             display: flex;
             justify-content: space-between;
             align-items: center;
             margin-top: 24px;
-            padding-top: 16px;
-            border-top: 1px solid var(--border);
+            padding-top: 18px;
+            border-top: 2px dashed var(--pink-blush);
             gap: 10px;
         }
 
         .btn {
             padding: 12px 18px;
-            border-radius: 10px;
-            font-weight: 700;
+            border-radius: 14px;
+            font-weight: 800;
             font-size: 0.9rem;
             cursor: pointer;
             border: none;
-            transition: all 0.2s;
+            transition: all 0.2s ease;
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -421,12 +542,13 @@
         }
 
         .btn-back {
-            background: #f1f5f9;
-            color: var(--secondary);
+            background: #ffe4ef;
+            color: var(--pink-deep);
+            border: 1.5px solid #f9a8d4;
         }
 
         .btn-back:hover:not(:disabled) {
-            background: #e2e8f0;
+            background: #fbcfe8;
         }
 
         .btn-back:disabled {
@@ -435,136 +557,154 @@
         }
 
         .btn-next {
-            background: var(--primary);
-            color: white;
+            background: linear-gradient(135deg, #ff7eb3 0%, #ec4899 100%);
+            color: #fff;
+            box-shadow: 0 6px 14px rgba(236, 72, 153, 0.26);
         }
 
         .btn-next:hover {
-            background: var(--primary-dark);
+            filter: brightness(1.04);
+            transform: translateY(-1px);
         }
 
         .btn-wa {
-            background: #25D366;
-            color: white;
+            background: linear-gradient(135deg, #25d366 0%, #16a34a 100%);
+            color: #fff;
             width: 100%;
             font-size: 1rem;
             padding: 14px;
             margin-top: 14px;
+            box-shadow: 0 8px 18px rgba(22, 163, 74, 0.25);
         }
 
         .btn-wa:hover {
-            background: #1ebe5d;
+            filter: brightness(1.04);
+            transform: translateY(-1px);
         }
 
         .btn-home {
-            background: #f1f5f9;
-            color: var(--secondary);
+            background: #fff0f6;
+            color: var(--pink-deep);
+            border: 2px solid var(--pink-blush);
             width: 100%;
             margin-top: 10px;
         }
 
         .palette-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
-            gap: 6px;
-            margin-top: 14px;
+            grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+            gap: 7px;
+            margin-top: 12px;
         }
 
         .pal-btn {
-            height: 36px;
-            border-radius: 8px;
-            border: 1px solid var(--border);
-            background: white;
-            font-weight: 700;
+            height: 38px;
+            border-radius: 10px;
+            border: 1.5px solid var(--pink-blush);
+            background: #fffafd;
+            color: var(--ink);
+            font-weight: 800;
             font-size: 0.82rem;
             cursor: pointer;
+            transition: transform 0.14s;
+        }
+
+        .pal-btn:hover {
+            transform: scale(1.06);
         }
 
         .pal-btn.active {
-            border: 2px solid var(--primary);
+            border: 2.5px solid var(--pink-deep);
+            box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.22);
         }
 
         .pal-btn.answered-correct {
-            background: var(--accent);
-            color: white;
-            border-color: var(--accent);
+            background: var(--ok);
+            color: #fff;
+            border-color: var(--ok);
         }
 
         .pal-btn.answered-wrong {
-            background: var(--danger);
-            color: white;
-            border-color: var(--danger);
+            background: var(--bad);
+            color: #fff;
+            border-color: var(--bad);
         }
 
+        /* Result */
         .result-box {
             text-align: center;
-            padding: 10px 0;
+            padding: 12px 0;
         }
 
         .score-circle {
-            width: 130px;
-            height: 130px;
+            width: 138px;
+            height: 138px;
             border-radius: 50%;
-            background: var(--primary-light);
-            border: 6px solid var(--primary);
+            background: linear-gradient(145deg, #fff5f9 0%, #fce7f3 100%);
+            border: 6px solid var(--pink-main);
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            margin: 16px auto;
+            margin: 18px auto;
+            box-shadow: 0 10px 22px rgba(236, 72, 153, 0.2);
         }
 
         .score-val {
-            font-size: 2.3rem;
-            font-weight: 800;
-            color: var(--primary);
+            font-family: 'Fredoka', sans-serif;
+            font-size: 2.45rem;
+            font-weight: 700;
+            color: var(--pink-deep);
             line-height: 1;
         }
 
         .score-label {
-            font-size: 0.78rem;
-            font-weight: 700;
-            color: var(--text-muted);
+            font-size: 0.76rem;
+            font-weight: 800;
+            color: var(--ink-muted);
             margin-top: 4px;
+            letter-spacing: 0.6px;
         }
 
         .stats-row {
             display: flex;
             justify-content: center;
-            gap: 20px;
+            gap: 14px;
             margin: 18px 0;
             flex-wrap: wrap;
         }
 
         .stat-pill {
             padding: 10px 18px;
-            border-radius: 12px;
-            font-weight: 700;
+            border-radius: 999px;
+            font-weight: 800;
             font-size: 0.9rem;
         }
 
         .stat-benar {
-            background: #ecfdf5;
+            background: var(--ok-bg);
             color: #065f46;
+            border: 1.5px solid #6ee7b7;
         }
 
         .stat-salah {
-            background: #fef2f2;
-            color: #991b1b;
+            background: var(--bad-bg);
+            color: #9f1239;
+            border: 1.5px solid #fda4af;
         }
 
         .hidden {
             display: none !important;
         }
 
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(4px); }
+        @keyframes popIn {
+            from { opacity: 0; transform: translateY(6px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
         @media (max-width: 600px) {
-            header h1 { font-size: 1.25rem; }
-            .card { padding: 18px; }
+            header h1 { font-size: 1.32rem; }
+            .card { padding: 18px; border-radius: 20px; }
             .quiz-controls { flex-wrap: wrap; }
             .btn { flex: 1; }
         }
@@ -573,9 +713,9 @@
 <body>
 
 <header>
-    <div class="badge-top">KURIKULUM MERDEKA • TA 2026/2027 • KELAS XI (11 MP1)</div>
-    <h1>Latihan Soal Administrasi Perkantoran (MPLB)</h1>
-    <p>Pengelolaan Administrasi Umum (Korespondensi & Tata Persuratan) dan Komunikasi di Tempat Kerja</p>
+    <div class="badge-top">🎀 PINK OFFICE EDITION • XI MP1 • KURIKULUM MERDEKA</div>
+    <h1>Latihan Soal Administrasi Perkantoran</h1>
+    <p>Pengelolaan Administrasi Umum (Korespondensi & Tata Persuratan) serta Komunikasi di Tempat Kerja ✨</p>
 </header>
 
 <div class="container">
@@ -583,26 +723,33 @@
     <!-- HALAMAN AWAL -->
     <div id="home-screen">
         <div class="nav-tabs">
-            <button class="tab-btn active" onclick="switchHomeTab('materi', this)">Ringkasan Materi</button>
-            <button class="tab-btn" onclick="switchHomeTab('sesi', this)">Mulai Latihan (100 Soal)</button>
+            <button class="tab-btn active" onclick="switchHomeTab('materi', this)">📖 Ringkasan Materi</button>
+            <button class="tab-btn" onclick="switchHomeTab('sesi', this)">💖 Mulai Latihan (100 Soal)</button>
         </div>
 
         <!-- RINGKASAN MATERI -->
         <div id="tab-materi" class="card">
+            <div class="office-vibe-bar">
+                <span class="vibe-chip">💌 Korespondensi & Surat</span>
+                <span class="vibe-chip">🗂️ Prosedur Administrasi</span>
+                <span class="vibe-chip">💬 Komunikasi Kantor</span>
+                <span class="vibe-chip">🌸 4 Sesi × 25 Soal</span>
+            </div>
+
             <div class="materi-header">
                 <h2>Ringkasan Materi Sesuai Kisi-Kisi</h2>
-                <span style="font-size: 0.82rem; color: var(--text-muted);">Klik judul topik untuk membuka</span>
+                <span style="font-size: 0.82rem; color: var(--ink-muted); font-weight: 600;">Klik kartu untuk baca</span>
             </div>
 
             <div class="accordion-item open">
                 <button class="accordion-title" onclick="toggleAccordion(this)">
-                    <span>1. Hakikat, Definisi, Istilah Lain, Fungsi & Peran Surat</span>
+                    <span>💌 1. Hakikat, Definisi, Istilah Lain, Fungsi & Peran Surat</span>
                     <span>▼</span>
                 </button>
                 <div class="accordion-content">
-                    <p><strong>Definisi & Istilah Lain:</strong> Surat adalah sarana komunikasi tertulis untuk menyampaikan informasi dari satu pihak ke pihak lain. Istilah lain yang berkaitan dengan surat dalam administrasi antara lain <em>warkat</em>, <em>korespondensi</em> (kegiatan surat-menyurat), dan <em>tata persuratan</em>.</p>
+                    <p><strong>Definisi & Istilah Lain:</strong> Surat adalah sarana komunikasi tertulis untuk menyampaikan informasi atau pernyataan dari satu pihak ke pihak lain. Istilah lain yang terkait dalam administrasi antara lain <em>warkat</em>, <em>korespondensi</em>, dan <em>tata persuratan</em>.</p>
                     <ul>
-                        <li><strong>Bukti Tertulis:</strong> Dokumen tertulis yang sah dan dapat dipertanggungjawabkan secara hukum atau administrasi (misalnya surat perjanjian, kwitansi, surat kuasa).</li>
+                        <li><strong>Bukti Tertulis:</strong> Dokumen tertulis yang sah dan dapat dipertanggungjawabkan (misalnya surat perjanjian, kwitansi, surat kuasa).</li>
                         <li><strong>Bukti Historis:</strong> Catatan perkembangan dan perjalanan sejarah organisasi dari waktu ke waktu.</li>
                         <li><strong>Alat Komunikasi & Duta Organisasi:</strong> Media penyampai pesan resmi sekaligus cerminan citra dan profesionalisme instansi.</li>
                         <li><strong>Pedoman Kerja & Alat Pengingat:</strong> Dasar pelaksanaan tugas (seperti surat tugas/keputusan) serta rujukan arsip di masa mendatang.</li>
@@ -612,21 +759,21 @@
 
             <div class="accordion-item">
                 <button class="accordion-title" onclick="toggleAccordion(this)">
-                    <span>2. Klasifikasi Surat Berdasarkan Sifatnya</span>
+                    <span>🏷️ 2. Klasifikasi Surat Berdasarkan Sifatnya</span>
                     <span>▼</span>
                 </button>
                 <div class="accordion-content">
                     <ul>
                         <li><strong>Surat Biasa:</strong> Isinya bersifat umum; jika diketahui pihak lain tidak merugikan atau mengganggu organisasi.</li>
-                        <li><strong>Surat Rahasia / Terbatas:</strong> Isinya hanya boleh diketahui oleh pejabat atau pihak tertentu yang berwenang.</li>
-                        <li><strong>Surat Sangat Rahasia:</strong> Isinya menyangkut keamanan/kepentingan vital organisasi atau negara; memerlukan pengamanan khusus dan sampul berlapis.</li>
+                        <li><strong>Surat Rahasia:</strong> Isinya hanya boleh diketahui oleh pejabat atau pihak tertentu yang berwenang.</li>
+                        <li><strong>Surat Sangat Rahasia:</strong> Isinya menyangkut keamanan/kepentingan vital organisasi atau negara; memerlukan pengamanan khusus.</li>
                     </ul>
                 </div>
             </div>
 
             <div class="accordion-item">
                 <button class="accordion-title" onclick="toggleAccordion(this)">
-                    <span>3. Bagian-Bagian Surat, Kaidah Penulisan & Bahasa Surat Bisnis</span>
+                    <span>✍️ 3. Bagian-Bagian Surat, Kaidah Penulisan & Bahasa Surat Bisnis</span>
                     <span>▼</span>
                 </button>
                 <div class="accordion-content">
@@ -639,18 +786,18 @@
                         <li><strong>Salam Pembuka, Isi Surat (Pembuka, Isi, Penutup), Salam Penutup, Tanda Tangan, Nama/Jabatan, serta Tembusan.</strong></li>
                     </ul>
                     <div class="highlight-box">
-                        <strong>Kaidah & Bahasa Efektif:</strong> Gunakan bahasa Indonesia yang baku (sesuai EYD/PUEBI), jelas, ringkas, sopan, lengkap, tidak bertele-tele, dan tidak menimbulkan makna ganda.
+                        <strong>🌸 Kaidah & Bahasa Efektif:</strong> Gunakan bahasa Indonesia yang baku (sesuai EYD/PUEBI), jelas, ringkas, sopan, lengkap, tidak bertele-tele, dan tidak menimbulkan makna ganda.
                     </div>
                 </div>
             </div>
 
             <div class="accordion-item">
                 <button class="accordion-title" onclick="toggleAccordion(this)">
-                    <span>4. Prosedur Penanganan Surat Masuk, Surat Keluar & Surat Rahasia</span>
+                    <span>📂 4. Prosedur Penanganan Surat Masuk, Surat Keluar & Surat Rahasia</span>
                     <span>▼</span>
                 </button>
                 <div class="accordion-content">
-                    <p><strong>Prosedur Penanganan Surat Masuk (Sistem Buku Agenda):</strong></p>
+                    <p><strong>Prosedur Penanganan Surat Masuk:</strong></p>
                     <ul>
                         <li>1) <strong>Penerimaan:</strong> Menerima surat, mengecek ketepatan alamat, dan menandatangani tanda terima.</li>
                         <li>2) <strong>Penyortiran:</strong> Memisahkan surat berdasarkan sifat/kepentingannya (biasa, penting, rahasia, pribadi).</li>
@@ -668,7 +815,7 @@
 
             <div class="accordion-item">
                 <button class="accordion-title" onclick="toggleAccordion(this)">
-                    <span>5. Komunikasi di Tempat Kerja & Komunikasi Langsung</span>
+                    <span>💬 5. Komunikasi di Tempat Kerja & Komunikasi Langsung</span>
                     <span>▼</span>
                 </button>
                 <div class="accordion-content">
@@ -681,37 +828,41 @@
             </div>
 
             <button class="btn btn-next" style="width: 100%; margin-top: 10px;" onclick="switchHomeTab('sesi', document.querySelectorAll('.tab-btn')[1])">
-                Lanjut ke Pilihan Sesi Soal →
+                Yuk Mulai Kerjain Soal! 🚀
             </button>
         </div>
 
         <!-- PILIH SESI -->
         <div id="tab-sesi" class="card hidden">
-            <h2 style="font-size: 1.2rem; color: var(--secondary); margin-bottom: 6px;">Pilih Sesi Latihan (25 Soal per Sesi)</h2>
-            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 18px;">Total <strong>100 soal</strong> terbagi ke dalam 4 sesi. Setiap jawaban memberikan <em>instant feedback</em> dan dapat dibagikan hasilnya ke WhatsApp.</p>
+            <h2 style="font-size: 1.25rem; color: var(--pink-deep); margin-bottom: 6px;">Pilih Sesi Latihanmu 💕</h2>
+            <p style="font-size: 0.9rem; color: var(--ink-muted); margin-bottom: 18px;">Ada <strong>100 soal</strong> seru yang terbagi jadi <strong>4 sesi</strong> (masing-masing 25 soal). Setiap kali kamu klik jawaban, langsung muncul feedback & pembahasan!</p>
 
             <div class="student-input-group">
-                <label for="student-name">Nama & Kelas (Opsional, untuk rekap hasil WA):</label>
-                <input type="text" id="student-name" placeholder="Contoh: Budi Santoso - XI MP 1">
+                <label for="student-name">✨ Nama & Kelas (Buat dikirim ke WhatsApp)</label>
+                <input type="text" id="student-name" placeholder="Contoh: Nayla Putri - XI MP 1">
             </div>
 
             <div class="session-grid">
                 <div class="session-card" onclick="startSession(0)">
+                    <span class="session-sticker">💌</span>
                     <div class="session-num">Sesi 1</div>
                     <div class="session-title">Soal 1 – 25</div>
                     <div class="session-desc">Hakikat, Fungsi, Peran & Sifat Surat</div>
                 </div>
                 <div class="session-card" onclick="startSession(1)">
+                    <span class="session-sticker">✍️</span>
                     <div class="session-num">Sesi 2</div>
                     <div class="session-title">Soal 26 – 50</div>
                     <div class="session-desc">Bagian Surat, Kaidah & Bahasa Bisnis</div>
                 </div>
                 <div class="session-card" onclick="startSession(2)">
+                    <span class="session-sticker">🗂️</span>
                     <div class="session-num">Sesi 3</div>
                     <div class="session-title">Soal 51 – 75</div>
                     <div class="session-desc">Prosedur Surat Masuk, Keluar & Rahasia</div>
                 </div>
                 <div class="session-card" onclick="startSession(3)">
+                    <span class="session-sticker">☕</span>
                     <div class="session-num">Sesi 4</div>
                     <div class="session-title">Soal 76 – 100</div>
                     <div class="session-desc">Komunikasi Tempat Kerja & Evaluasi</div>
@@ -742,12 +893,12 @@
 
         <div class="quiz-controls">
             <button class="btn btn-back" id="btn-prev" onclick="prevQuestion()">← Back</button>
-            <button class="btn btn-back" onclick="quitToHome()" style="font-size: 0.82rem;">Menu Sesi</button>
+            <button class="btn btn-back" onclick="quitToHome()" style="font-size: 0.82rem;">🎀 Ganti Sesi</button>
             <button class="btn btn-next" id="btn-next" onclick="nextQuestion()">Selanjutnya →</button>
         </div>
 
-        <div style="margin-top: 22px; border-top: 1px dashed var(--border); padding-top: 14px;">
-            <div style="font-size: 0.82rem; font-weight: 700; color: var(--text-muted);">Nomor Soal Sesi Ini:</div>
+        <div style="margin-top: 22px; border-top: 2px dashed var(--pink-blush); padding-top: 14px;">
+            <div style="font-size: 0.82rem; font-weight: 800; color: var(--pink-deep);">📌 Peta Nomor Soal Sesi Ini:</div>
             <div class="palette-grid" id="palette-grid"></div>
         </div>
     </div>
@@ -756,26 +907,26 @@
     <div id="result-screen" class="card hidden">
         <div class="result-box">
             <span class="topic-tag" id="res-session-label">Sesi Selesai</span>
-            <h2 style="margin-top: 10px; font-size: 1.4rem;">Hasil Latihan Soal</h2>
-            <p id="res-student-name" style="color: var(--text-muted); font-weight: 600;"></p>
+            <h2 style="margin-top: 10px; font-size: 1.45rem; color: var(--pink-deep);">Yeay! Sesi Selesai 🎉</h2>
+            <p id="res-student-name" style="color: var(--ink-muted); font-weight: 700;"></p>
 
             <div class="score-circle">
                 <div class="score-val" id="res-score">0</div>
-                <div class="score-label">NILAI</div>
+                <div class="score-label">NILAI KAMU</div>
             </div>
 
             <div class="stats-row">
-                <div class="stat-pill stat-benar">Benar: <span id="res-correct">0</span></div>
-                <div class="stat-pill stat-salah">Salah: <span id="res-wrong">0</span></div>
+                <div class="stat-pill stat-benar">💖 Benar: <span id="res-correct">0</span></div>
+                <div class="stat-pill stat-salah">🌸 Salah: <span id="res-wrong">0</span></div>
             </div>
 
-            <p id="res-message" style="font-size: 0.95rem; max-width: 500px; margin: 0 auto 16px;"></p>
+            <p id="res-message" style="font-size: 0.95rem; max-width: 500px; margin: 0 auto 16px; font-weight: 600;"></p>
 
             <button class="btn btn-wa" onclick="shareToWhatsApp()">
-                Kirim Hasil ke WhatsApp
+                📲 Share Hasil ke WhatsApp
             </button>
             <button class="btn btn-home" onclick="quitToHome()">
-                Kembali ke Halaman Awal
+                🏠 Kembali ke Halaman Awal
             </button>
         </div>
     </div>
@@ -1448,7 +1599,7 @@ const questionBank = [
         q: "Urutan yang tepat setelah petugas membuka amplop surat masuk dinas biasa adalah ....",
         opts: ["Mencatat surat dan mengarahkannya/mendisposisikannya untuk ditindaklanjuti", "Mengirimnya kembali ke pengirim", "Menghancurkan isi surat", "Menghapus tanggal pada surat"],
         ans: 0,
-        exp: "Setelah dibuka dan diperiksa kelengkapannya, surat dicatat dan diarahkan/didisposisi untuk ditindaklanjuti."
+        exp: "Setelah dibuka dan diperiksa kelengkapannya, surat dicatat dan diarahkan/didisposisikan untuk ditindaklanjuti."
     },
     {
         topic: "Evaluasi - Prosedur Surat Keluar",
@@ -1550,7 +1701,7 @@ function renderQuestion() {
     const qObj = sessionQuestions[currentQIndex];
     const selectedOpt = userAnswers[currentQIndex];
 
-    document.getElementById('q-topic').textContent = `Sesi ${currentSessionIndex + 1} • ${qObj.topic}`;
+    document.getElementById('q-topic').textContent = `🌸 Sesi ${currentSessionIndex + 1} • ${qObj.topic}`;
     document.getElementById('q-counter').textContent = `Soal ${currentQIndex + 1} / 25`;
     document.getElementById('progress-fill').style.width = `${((currentQIndex + 1) / 25) * 100}%`;
     document.getElementById('q-text').textContent = `${currentQIndex + 1}. ${qObj.q}`;
@@ -1584,8 +1735,8 @@ function renderQuestion() {
         fbBox.style.display = 'block';
         fbBox.className = `feedback-box ${isCorrect ? 'correct' : 'wrong'}`;
         document.getElementById('feedback-title').textContent = isCorrect
-            ? 'Jawaban Benar'
-            : `Jawaban Belum Tepat — Kunci: ${letters[qObj.ans]}`;
+            ? '💖 Keren, Jawabanmu Benar!'
+            : `🌷 Belum Tepat — Kunci Jawaban: ${letters[qObj.ans]}`;
         document.getElementById('feedback-exp').textContent = qObj.exp;
     } else {
         fbBox.style.display = 'none';
@@ -1593,7 +1744,7 @@ function renderQuestion() {
 
     document.getElementById('btn-prev').disabled = (currentQIndex === 0);
     const btnNext = document.getElementById('btn-next');
-    btnNext.textContent = (currentQIndex === 24) ? 'Selesai & Lihat Nilai' : 'Selanjutnya →';
+    btnNext.textContent = (currentQIndex === 24) ? '🎉 Selesai & Lihat Nilai' : 'Selanjutnya →';
 
     updatePaletteActive();
 }
@@ -1671,16 +1822,16 @@ function showResult() {
     document.getElementById('quiz-screen').classList.add('hidden');
     document.getElementById('result-screen').classList.remove('hidden');
 
-    document.getElementById('res-session-label').textContent = `Sesi ${currentSessionIndex + 1} (${sessionRanges[currentSessionIndex]})`;
+    document.getElementById('res-session-label').textContent = `🎀 Sesi ${currentSessionIndex + 1} (${sessionRanges[currentSessionIndex]})`;
     document.getElementById('res-student-name').textContent = `Nama/Kelas: ${studentName}`;
     document.getElementById('res-score').textContent = score;
     document.getElementById('res-correct').textContent = correctCount;
     document.getElementById('res-wrong').textContent = wrongCount;
 
     let msg = '';
-    if (score >= 85) msg = 'Hasil sangat baik. Pemahaman materi sudah matang.';
-    else if (score >= 70) msg = 'Hasil cukup baik. Silakan ulas kembali soal yang masih keliru.';
-    else msg = 'Perlu latihan ulang. Baca ringkasan materi terlebih dahulu lalu coba kembali.';
+    if (score >= 85) msg = '✨ Mantap banget! Kamu sudah menguasai materi dengan sangat baik.';
+    else if (score >= 70) msg = '🌸 Bagus! Yuk cek lagi beberapa soal yang masih keliru biar makin mantap.';
+    else msg = '💕 Tetap semangat! Baca ringkasan materi dulu lalu coba lagi ya.';
     document.getElementById('res-message').textContent = msg;
 }
 
@@ -1691,12 +1842,12 @@ function shareToWhatsApp() {
     const wrong = document.getElementById('res-wrong').textContent;
     const sessionRanges = ['Soal 1–25', 'Soal 26–50', 'Soal 51–75', 'Soal 76–100'];
 
-    const text = `*HASIL LATIHAN SOAL XI MP1 (KURIKULUM MERDEKA)*\n` +
+    const text = `🎀 *HASIL LATIHAN SOAL XI MP1 (KURIKULUM MERDEKA)* 🎀\n` +
                  `Nama/Kelas: *${studentName}*\n` +
                  `Sesi: *Sesi ${currentSessionIndex + 1} (${sessionRanges[currentSessionIndex]})*\n` +
-                 `Benar: *${correct}/25*\n` +
-                 `Salah: *${wrong}/25*\n` +
-                 `Nilai: *${score}*`;
+                 `💖 Benar: *${correct}/25*\n` +
+                 `🌸 Salah: *${wrong}/25*\n` +
+                 `🏆 Nilai: *${score}*`;
 
     const waUrl = `https://wa.me/?text=${encodeURIComponent(text)}`;
     window.open(waUrl, '_blank');
